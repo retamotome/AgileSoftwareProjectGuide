@@ -31,7 +31,7 @@ This guide covers practical activities in software projects and software enginee
 
 For an introductory presentation, see:  
 入門介紹請參考：  
-[Lesson 01: Agile and Software Engineering｜敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md)  
+[Agile and Software Engineering｜敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md)  
 
 ## Key Project Phases｜專案主要階段
 
@@ -52,8 +52,8 @@ For an introductory presentation, see:
 * Market research, business case development, and stakeholder engagement.  
   市場調查、商業案例建立與利害關係人溝通。
 
-* Building on [Lesson 02: Business Requirement Definition](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md) to **capture and validate stakeholder needs**.  
-  依照 [Lesson 02: 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md) 之流程，**蒐集與驗證利害關係人需求**。
+* Building on [Business Requirement Definition](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md) to **capture and validate stakeholder needs**.  
+  依照 [商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md) 之流程，**蒐集與驗證利害關係人需求**。
 
   * Systematically elicit, document, and confirm stakeholder requirements to ensure alignment with business objectives and stakeholder expectations.  
     以系統化方式蒐集、記錄並確認需求，確保與商業目標及利害關係人期望一致。

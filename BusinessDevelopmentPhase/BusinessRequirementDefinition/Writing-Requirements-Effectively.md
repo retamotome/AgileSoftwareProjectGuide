@@ -23,8 +23,8 @@ All **Feature Requirements** should include **Specification by Example** scenari
 For more background, see:  
 更多背景知識請參考：
 
-- [Lesson 01: Agile and Software Engineering 敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md)
-- [Lesson 02: Business Requirement Definition 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md)  
+- [Agile and Software Engineering 敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md)
+- [Business Requirement Definition 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md)  
 - [How To Run a Design Thinking Workshop](https://facilitator.com/blog/how-to-run-a-design-thinking-workshop)  
 
 Recommended books:  
@@ -47,8 +47,8 @@ Recommended books:
 
 ## Procedure ｜ 流程
 
-Requirements are created following the approach in [Lesson 02: Business Requirement Definition 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md).  
-需求建立需依循 [Lesson 02: Business Requirement Definition 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md) 的方法。  
+Requirements are created following the approach in [Business Requirement Definition 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md).  
+需求建立需依循 [Business Requirement Definition 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md) 的方法。  
 
 Each requirement should include tables which be presented using the method from [Specification by Example](https://www.amazon.com/Specification-Example-Successful-Deliver-Software/dp/1617290084):  
 每一項需求應包含以下表格，並採用 [Specification by Example](https://www.tenlong.com.tw/products/9789862019481) 方法呈現：
