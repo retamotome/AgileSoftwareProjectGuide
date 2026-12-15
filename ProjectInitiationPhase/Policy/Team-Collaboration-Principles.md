@@ -70,7 +70,7 @@ Make every meeting purposeful, factual, and action-oriented.
 > [!IMPORTANT]  
 > Speak the Truth, No Nonsense, No Acting.  
 > 講真話，不講廢話，不要演戲。  
-> Communicate honestly and directly. Avoid meaningless discussions, > unnecessary embellishments, political games, or performative behavior.  
+> Communicate honestly and directly. Avoid meaningless discussions, unnecessary embellishments, political games, or performative behavior.  
 > 誠實且直接地表達，不要進行沒有意義的討論、不必要的包裝、政治操作或表演式溝通。  
 
 * Record, Verify, and Report.  
