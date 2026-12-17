@@ -58,7 +58,12 @@ BDD 能夠將商業需求轉化為清楚且可驗證的情境（Scenarios），�
 
 + 2026-06-09 [被黃仁勳酸「自以為上帝」！OpenAI 叛將阿莫迪，如何成為改寫 AI 規則的「超級領跑者」？](https://www.managertoday.com.tw/articles/view/72245)   
 
-</details>
+</details>  
+
+| Series 系列 | Description 說明 |
+|:--|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [System Rollouts & Project Minefields｜系統導入與專案暗戰](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md) <br>☑️ Chinese Only.<br>Approaching enterprise technology and transformation initiatives from a systems analyst's perspective to uncover organizational friction, hidden contract traps, and technical blind spots before they derail execution.<br>從系統分析師視角切入，揭露大型系統與數位轉型專案背後的組織摩擦、合約陷阱與技術風險排雷心法。  |
+
 
 ## Key Expected Deliverables ｜ 主要交付成果
 

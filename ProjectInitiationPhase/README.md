@@ -31,14 +31,19 @@ The initiation phase establishes the foundation for a successful Agile software 
 > + 2026-06-10 [前台積電主管親選！讀完這 6 本書，您也能帶出高績效團隊](https://www.managertoday.com.tw/columns/view/72320)  
 > + 2026-05-29 [「我們確實落後！」皮蔡的誠實告白：Google 在 AI 賽道上做了哪些取捨？](https://www.managertoday.com.tw/articles/view/72229)  
 
-</details>
+</details>  
 
-## 管理政策 | Management Policy
+
+| Series 系列 | Description 說明 |
+|:--|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/Management/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/Management/img/mgt_cover.png" width="200"></a> | [Auspiciousness Academy of Management｜吉祥院管理學院](https://github.com/retamotome/SelfDirectedTraining/blob/main/Management/README.md) <br>Insights into software management, risk control, cybersecurity governance, and project management—helping you grasp the key principles of management and governance.<br>分享軟體管理、風險控管、資安治理與專案管理的知識與實務心得，帶你深入探索管理與治理的核心要點。  |
+
+## 管理政策｜Management Policy
 
 * [Agile Code of Conduct｜敏捷準則](./Policy/Agile-Code-of-Conduct.md)   
 * [Team Collaboration Principles｜團隊協作原則](./Policy/Team-Collaboration-Principles.md)  
-* [Software Security Management Policy | 軟體安全管理政策](./Policy/Software-Security-Management/Software-Security-Management-Policy.md)   
-  * [Software Security Management Implementation Guidelines | 軟體安全管理施行細則](./Policy/Software-Security-Management/Software-Security-Management-Action.md)   
+* [Software Security Management Policy｜軟體安全管理政策](./Policy/Software-Security-Management/Software-Security-Management-Policy.md)   
+  * [Software Security Management Implementation Guidelines｜軟體安全管理施行細則](./Policy/Software-Security-Management/Software-Security-Management-Action.md)   
 
 ## Environment Setup｜環境建置
 
@@ -47,7 +52,7 @@ The initiation phase establishes the foundation for a successful Agile software 
 * When possible, provide a virtual environment so developers can implement and validate solutions without relying on physical hardware.  
   在可行情況下提供虛擬環境，使開發人員能在不依賴實體硬體的情況下進行實作與驗證。
 
-**Tutorials | 教學**
+**Tutorials｜教學**
 
 * GitLab 
   * [Draw.io Integration with GitLab](./Environment/GitLab/drawio-Integration.md)   
@@ -115,13 +120,6 @@ Therefore, ARCI should be applied **adaptively**:
 * **High maturity Agile teams:** Use ARCI lightly or as a discussion tool, ensuring it does not undermine team autonomy or shared accountability.  
   **高成熟度敏捷團隊：** 輕量使用 ARCI 或作為討論工具，避免影響團隊自主性與共同責任。
 
-<details>
-<summary>News and Reference｜參考資訊</summary>
-
-+ 2025-08-12 [後敏捷時代的組織再造：為何淘汰Scrum Master是第一步？AI與系統化賦能的實戰指南](https://www.find.org.tw/indus_trend/browse/09db48ac70d0e66e03f2d9c002c014cc)  
-
-</details>
-
 ---
 
 # License｜授權條款
@@ -136,7 +134,7 @@ For the complete license terms, rights and obligations, restrictions on use, and
 ---
 
 > [!note]  
-> **AI Translation Notice | AI 翻譯說明**  
+> **AI Translation Notice｜AI 翻譯說明**  
 > The Chinese content of this document has been generated through AI-based translation and is presented using Traditional Chinese characters and terminology commonly used in Taiwan to ensure clarity, localization, and readability.  
 > 本文之中文內容係由人工智慧（AI）翻譯產出，並採用正體中文及台灣常用語彙進行表述，以確保內容符合在地語言之使用與閱讀習慣。  
 

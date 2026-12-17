@@ -97,7 +97,11 @@ For an introductory presentation, see:
 > 在**商業(需求)發展階段**，測試工程重點為使用**行為驅動開發（BDD）** 來驗證**商業需求**。  
 >  
 > Test engineering in **Software Development** focuses on verifying **implementation correctness** using **test-driven approaches (TDD)**.  
-> 在**軟體開發階段**，測試工程重點為使用**測試驅動開發（TDD）** 來驗證**實作正確性**。  
+> 在**軟體開發階段**，測試工程重點為使用**測試驅動開發（TDD）** 來驗證**實作正確性**。   
+
+| Series 系列 | Description 說明 |
+|:--|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/AgileSoftwareEngineering/img/sw_cover.png" width="200"></a> | [Auspiciousness Software Engineering Research Center｜吉祥院軟體工程研究中心](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/README.md) <br>Sharing knowledge in software engineering—covering process design, management techniques, CI/CD, agile practices, and various frameworks—to help you master the core essentials of development and management.<br>分享軟體工程相關知識，涵蓋流程設計、管理技術、CI/CD、敏捷方法與各種框架，帶你全面掌握開發與管理的核心要點。  |
 
 ---
 
