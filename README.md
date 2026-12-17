@@ -68,7 +68,11 @@ For an introductory presentation, see:
 ### Software Development｜軟體發展階段
 
 * Iterative design, implementation, testing, and integration to deliver working software.  
-  透過反覆迭代進行設計、實作、測試與整合，交付可運作的軟體。
+  透過反覆迭代進行設計、實作、測試與整合，交付可運作的軟體。   
+
+| Series 系列 | Description 說明 |
+|:--|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/AgileSoftwareEngineering/img/sw_cover.png" width="200"></a> | [Auspiciousness Software Engineering Research Center｜吉祥院軟體工程研究中心](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/README.md) <br>Sharing knowledge in software engineering—covering process design, management techniques, CI/CD, agile practices, and various frameworks—to help you master the core essentials of development and management.<br>分享軟體工程相關知識，涵蓋流程設計、管理技術、CI/CD、敏捷方法與各種框架，帶你全面掌握開發與管理的核心要點。  |
 
 #### System Design | 系統設計   
 
@@ -77,14 +81,7 @@ For an introductory presentation, see:
 | <a href="./SoftwareDevelopmentPhase/System-Design-Considerations/README.md" target="_blank"><image src="./SoftwareDevelopmentPhase/img/PracticalSystemDesignConsiderations.png" width="200"></a> | [Practical System Design Considerations｜系統設計實務考量](./SoftwareDevelopmentPhase/System-Design-Considerations/README.md) <br>This section provides a concise overview of key reliability strategies and general considerations essential during the Requirement Analysis phase of software engineering and project management, along with practical tips based on my real-world experience.<br>本章節提供在軟體工程與專案管理的需求分析階段中，關鍵可靠性策略與一般考量的簡要概述，並附上我在實務經驗中的一些實用建議。<br> ☑️ English ☑️ Chinese |
 | <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/SystemDesignPhilosophy/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/OpenCourseware/SystemDesignPhilosophy/img/SystemDesignPhilosophy.png" width="200"></a> | [以四大關鍵思維看系統設計哲學](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/SystemDesignPhilosophy/README.md)<br> ☑️ Chinese Only<br>This course explores system design through systems thinking, software engineering principles, and interdisciplinary perspectives. By challenging conventional assumptions, analyzing trade-offs, learners will develop the ability to identify root causes, simplify complexity, and discover effective solutions that optimize the system as a whole. <br>本課程結合系統思維、軟體工程原則與跨領域觀點，探索系統設計的核心。透過挑戰既有假設、分析取捨，培養學習者洞察問題根源、化繁為簡，並尋找能夠最佳化整體系統的有效解決方案之能力。  |  
 
-### Maintenance｜維護階段
-
-* Post-deployment bug fixes, performance improvements, and feature enhancements.  
-  上線後之錯誤修復、效能最佳化與功能擴充。
-
-
-
-## About Test Engineering｜關於測試工程
+### About Test Engineering｜關於測試工程
 
 > [!note]  
 > Both the **Business Development** and **Software Development** phases include practices on:  
@@ -99,9 +96,10 @@ For an introductory presentation, see:
 > Test engineering in **Software Development** focuses on verifying **implementation correctness** using **test-driven approaches (TDD)**.  
 > 在**軟體開發階段**，測試工程重點為使用**測試驅動開發（TDD）** 來驗證**實作正確性**。   
 
-| Series 系列 | Description 說明 |
-|:--|:----------|
-| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/AgileSoftwareEngineering/img/sw_cover.png" width="200"></a> | [Auspiciousness Software Engineering Research Center｜吉祥院軟體工程研究中心](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/README.md) <br>Sharing knowledge in software engineering—covering process design, management techniques, CI/CD, agile practices, and various frameworks—to help you master the core essentials of development and management.<br>分享軟體工程相關知識，涵蓋流程設計、管理技術、CI/CD、敏捷方法與各種框架，帶你全面掌握開發與管理的核心要點。  |
+### Maintenance｜維護階段
+
+* Post-deployment bug fixes, performance improvements, and feature enhancements.  
+  上線後之錯誤修復、效能最佳化與功能擴充。
 
 ---
 
