@@ -129,7 +129,11 @@ Please refer to the [System Health Monitoring](./Healthy-Monitoring/README.md) f
 
 ### Overview | 概述  
 Please refer to the [From Error Handling to Robustness: Understanding Fault Tolerance, Resilience, and Graceful Degradation](RobustnessOverview.md) for details.  
-詳細內容請參考 [從 錯誤處理 到 魯棒性：瞭解 容錯能力、韌性 與 優雅降級](RobustnessOverview.md)。
+詳細內容請參考 [從 錯誤處理 到 魯棒性：瞭解 容錯能力、韌性 與 優雅降級](RobustnessOverview.md)。   
+
+| Video 影片 | Description 說明 |
+|:----|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/SystemDesignPhilosophy/2026-07-30.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/OpenCourseware/SystemDesignPhilosophy/img/2026-07-30.png" width="200"></a> | [碧海潮生曲的系統架構學 -- 從《射鵰英雄傳》看《易經》、五音、五行到狀態機](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/SystemDesignPhilosophy/2026-07-30.md)<br>:bookmark:《碧海潮生曲》呈現一種典型且常見的系統陣亡模式：正回授共振崩潰。<br> ☑️ Chinese |
 
 ### Redundancy and Failover | 冗餘與故障切換  
 
