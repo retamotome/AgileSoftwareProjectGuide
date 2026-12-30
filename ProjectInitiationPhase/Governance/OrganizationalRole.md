@@ -1,6 +1,6 @@
 # Organizational Governance × Role Positioning: Collaboration Strategy & Exit Signals  <br>組織治理結構 × 角色定位：合作策略與離場訊號    
 
-[![Organizational Governance × Role Positioning](./img/OrganizationalRole.png)](../../ProjectInitiationPhase/README.md)  
+[![Organizational Governance × Role Positioning](./img/OrganizationalRole.png)](../README.md)  
 
 ## Overview <br>概述  
 
