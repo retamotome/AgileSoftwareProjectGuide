@@ -47,7 +47,7 @@ The initiation phase establishes the foundation for a successful Agile software 
 
 | Guidance 指南 | Description 說明 | 
 |:-----|:-------|
-| <a href="./Governance/OrganizationalRole.md" target="_blank"><image src="./Governance/img/OrganizationalRole.png" width="200"></a> | [Organizational Governance × Role Positioning: Collaboration Strategy & Exit Signals｜組織治理結構 × 角色定位：合作策略與離場訊號](./Governance/OrganizationalRole.md) <br>This note cross-references underlying **organizational governance** (system-driven vs. relationship/founder-driven) with individual **role positioning** (delivery vs. calibration), establishing a universal evaluation and risk-control framework.<br>本筆記將組織底層的**治理結構**（制度流程驅動 vs. 核心人物關係驅動）與個人的**角色定位**（交付型角色 vs. 校準型角色）交叉比對，建立一套通用評估與風險控管框架。  <br> ☑️ English ☑️ Chinese  |
+| <a href="./Governance/OrganizationalRole.md" target="_blank"><image src="./Governance/img/OrganizationalRole.png" width="200"></a> | [Organizational Governance × Role Positioning: Collaboration Strategy & Exit Signals<br>組織治理結構 × 角色定位：合作策略與離場訊號](./Governance/OrganizationalRole.md) <br>This note cross-references underlying **organizational governance** (system-driven vs. relationship/founder-driven) with individual **role positioning** (delivery vs. calibration), establishing a universal evaluation and risk-control framework.<br>本筆記將組織底層的**治理結構**（制度流程驅動 vs. 核心人物關係驅動）與個人的**角色定位**（交付型角色 vs. 校準型角色）交叉比對，建立一套通用評估與風險控管框架。  <br> ☑️ English ☑️ Chinese  |
 
 ## Environment Setup｜環境建置
 
