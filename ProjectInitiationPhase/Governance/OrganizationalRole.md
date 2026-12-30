@@ -10,19 +10,21 @@ This note cross-references underlying **organizational governance** (system-driv
 
 ---
 
-## Five Diagnostic Indicators of Organizational Governance｜組織治理結構的 5 項前置判讀指標  
+## Organizational Governance Diagnostic Matrix: 8 Core Indicators｜組織治理結構判讀矩陣：8 項核心整合指標  
 
-Before evaluating a collaboration or joining a new organization, assess its operating logic through these five objective signals.  
-在評估合作或進入新組織前，可透過以下五個客觀訊號判讀其底層運作邏輯。  
+Before evaluating a collaboration or joining a new organization, diagnose its underlying operating logic across these eight consolidated dimensions and observe the friction points when transitioning between models.  
+在評估合作或進入新組織前，可透過以下八項整併後的觀察維度判讀其底層運作邏輯，並掌握跨模式切換時的潛在摩擦點。  
 
-
-| Dimension<br>觀察維度 | System-Driven<br>制度流程驅動 | Founder or Core-Driven<br>核心人物關係驅動 |
-| :--- | :--- | :--- |
-| **Major project escalation & sign-off**<br>重大專案卡關拍板 | Resolved via RACI matrices, contract terms, or committee rules.<br>回到 RACI 權責矩陣、合約條款或委員會規則裁決。 | Relies on private alignment and nods from founders, executives, or inner-circle loyalists.<br>依賴創辦人、高層或特定核心嫡系的私下協調與點頭。 |
-| **Weight of tickets & meeting notes**<br>工單與會議紀錄效力 | Unticketed requests do not count; spec changes follow formal Change Requests (CR).<br>未進系統的需求不算數；規格異動走正式變更程序（CR）。 | Systems and notes are mostly post-hoc compliance; real priorities move via verbal or DM cues.<br>系統與文件多為事後補件；真實優先順序由口頭或私訊決定。 |
-| **Cross-functional conflict resolution**<br>跨部門衝突解決方式 | Compares metrics, specs, and written definitions to clarify boundaries.<br>比對觀察資訊、規格與書面定義，按邊界釐清權責。 | Depends on manager seniority and executive proximity; often ends in face-saving compromise.<br>視雙方主管輩分與高層親疏而定，常以表面圓滿妥協收場。 |
-| **Specialist track & evaluation**<br>專家型角色編制考核 | Offers a dedicated individual-contributor track (Staff/Principal) with impact metrics.<br>具備獨立專業雙軌制（Staff / Principal）與影響力指標。 | Lacks specialist titles; often parked under a senior sponsor as an aide or advisor.<br>缺乏獨立專家職等，常掛在特定大主管底下當特助或顧問。 |
-| **Bad-news escalation path**<br>壞消息上報路徑 | Red alerts are standard guardrails focused on containment and Root Cause Analysis (RCA).<br>紅燈預警為標準防呆機制，重點在止損與根因分析（RCA）。 | Bad news is filtered and softened upward; direct warnings risk being read as disrupting harmony.<br>壞消息須經層層修飾才能上達，直接報憂易被視為破壞和諧。 |
+| Dimension<br>評估維度 | System-Driven<br>制度流程驅動 | Founder / Core-Driven<br>核心人物關係驅動 | Transition Friction Points<br>兩邊切換時的摩擦點 |
+| :--- | :--- | :--- | :--- |
+| **1. Authority & Escalation Sign-off**<br>權力來源與重大卡關拍板 | Derived from formal role mandates, SOPs, RACI matrices, contracts, and committee rules.<br>來自正式職位授權、書面流程（SOP）、RACI 權責矩陣、合約條款與委員會規則裁決。 | Derived from inner-circle trust, dynamic sponsorship, and private nods from founders or core loyalists.<br>來自創辦人、高層或其核心嫡系的信任圈、動態授權與私下協調點頭。 | **Charters vs. Nods:** System-driven tracks written authority; core-driven tracks who actually approves.<br>前者看「權限表寫什麼」；後者看「誰點頭才算數」。 |
+| **2. Weight of Tickets & Records**<br>工單與會議紀錄效力 | Unticketed requests do not count; scope changes require formal Change Requests (CR).<br>未進系統的需求不算數；規格異動走正式變更程序（CR）。 | Systems and notes are post-hoc compliance; real priorities move via verbal or DM cues.<br>系統與文件多為事後補件；真實優先順序由口頭或私訊決定。 | **Auditability vs. Agility:** Treating verbal cues as non-binding stalls execution in core-driven teams.<br>若在關係驅動組織堅持「沒開單就不動」，會被視為缺乏彈性、不配合急件。 |
+| **3. Cross-Level & Horizontal Alignment**<br>跨級與橫向溝通 | Direct, fact-based alignment across roles is encouraged; informing the direct manager suffices.<br>鼓勵基於事實與角色職責直接對齊，知會直屬主管即可。 | Communication paths are political boundaries; bypassing layers disrupts narrative control.<br>溝通路徑即政治邊界；越級或跨部門直球易被視為破壞敘事與控場。 | **Efficiency vs. Protocol:** Direct communicators get labeled "unruly" or "hard to manage."<br>效率導向者在後者容易被貼上「不懂規矩」或「難管」的標籤。 |
+| **4. Risk Disclosure & Bad-News Escalation**<br>風險揭露與壞消息上報 | Early red alerts are standard guardrails focused on containment and Root Cause Analysis (RCA).<br>越早公開風險越加分；紅燈預警為標準防呆機制，重點在止損與根因分析（RCA）。 | Surface harmony is prioritized; bad news is softened upward and pre-digested by core sponsors.<br>檯面上維持和諧與可控敘事；風險與壞消息須私下先給核心人物消化潤飾再包裝上報。 | **Transparency vs. Cleanup Cost:** Exposing raw risks publicly triggers political cleanup overhead.<br>「把問題攤在陽光下」在後者常被算成額外的政治善後成本。 |
+| **5. Performance & Specialist Evaluation**<br>績效認定與專家角色考核 | Measured by quantifiable deliverables, SLAs, or attributable decision impact on a formal IC track (Staff/Principal).<br>看可量化的交付物、指標達成率或可歸因影響力，具備獨立專業雙軌制（Staff / Principal）。 | Measured by relieving sponsor burdens, holding key situations, team loyalty, and ad-hoc aide roles.<br>看能否替核心人物分憂、守住關鍵局勢與向心力，缺乏獨立專家職等（常掛名特助或顧問）。 | **Non-Linear Value Blind Spot:** Preventive calibration and architecture reviews resist rigid grading.<br>偏重「防呆、校準、架構評估」的非線性貢獻，在後者較難寫進制式考績。 |
+| **6. Resource & Budget Allocation**<br>資源與預算爭取 | Driven by data models, ROI calculations, and standardized sign-off workflows.<br>靠觀察資訊模型、ROI 試算與標準簽核流程推進。 | Driven by narrative framing for top executives and the proposer's political credit line.<br>靠「敘事好不好向決策者交代」以及提案者自身的政治信用額度。 | **Math vs. Equilibrium:** Sound ROI still gets shelved if a proposal threatens legacy balances.<br>算式成立不代表拿得到資源；案子若會動搖舊有平衡，往往會被壓下來。 |
+| **7. Cross-Functional Conflict Resolution**<br>跨部門衝突解決方式 | Resolved by comparing metrics, specs, and written definitions to clarify ownership boundaries.<br>比對觀察資訊、規格與書面定義，按邊界釐清權責。 | Resolved by manager seniority and executive proximity, often ending in face-saving compromises.<br>視雙方主管輩分與高層親疏而定，常以表面圓滿妥協收場。 | **Precision vs. Harmony:** Pressing for exact ownership lines feels unnecessarily adversarial.<br>堅持用規格劃清責任界線，在關係驅動體制下易被解讀為故意讓友軍難看。 |
+| **8. Documentation & Self-Protection**<br>衝突紀錄與自我保護 | Paper trails are basic professional hygiene—objective, issue-focused, and closed once resolved.<br>書面紀錄（Paper trail）是基本專業衛生，對事不對人，結案即翻篇。 | Written records signal distrust; locking down evidence shifts the relationship into high-alert calculation.<br>白紙黑字常被解讀為防備或不信任；一旦鎖死證據，雙方關係會進入高警戒的精算模式。 | **Hygiene vs. Defensiveness:** Fact-based self-protection gets priced as a high-defense outlier node.<br>習慣靠事實自保的人，在後者容易被歸類為「高防禦力、需謹慎對接的特殊節點」。 |
 
 ---
 
