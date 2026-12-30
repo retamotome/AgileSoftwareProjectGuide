@@ -38,12 +38,16 @@ The initiation phase establishes the foundation for a successful Agile software 
 |:--|:----------|
 | <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/Management/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/Management/img/mgt_cover.png" width="200"></a> | [Auspiciousness Academy of Management｜吉祥院管理學院](https://github.com/retamotome/SelfDirectedTraining/blob/main/Management/README.md) <br>Insights into software management, risk control, cybersecurity governance, and project management—helping you grasp the key principles of management and governance.<br>分享軟體管理、風險控管、資安治理與專案管理的知識與實務心得，帶你深入探索管理與治理的核心要點。  |
 
-## 管理政策｜Management Policy
+## Management Policy｜管理政策   
 
 * [Agile Code of Conduct｜敏捷準則](./Policy/Agile-Code-of-Conduct.md)   
 * [Team Collaboration Principles｜團隊協作原則](./Policy/Team-Collaboration-Principles.md)  
 * [Software Security Management Policy｜軟體安全管理政策](./Policy/Software-Security-Management/Software-Security-Management-Policy.md)   
   * [Software Security Management Implementation Guidelines｜軟體安全管理施行細則](./Policy/Software-Security-Management/Software-Security-Management-Action.md)   
+
+| Guidance 指南 | Description 說明 | 
+|:-----|:-------|
+| <a href="./Governance/OrganizationalRole.md" target="_blank"><image src="./Governance/img/OrganizationalRole.png" width="200"></a> | [Organizational Governance × Role Positioning: Collaboration Strategy & Exit Signals｜組織治理結構 × 角色定位：合作策略與離場訊號](./Governance/OrganizationalRole.md) <br>This note cross-references underlying **organizational governance** (system-driven vs. relationship/founder-driven) with individual **role positioning** (delivery vs. calibration), establishing a universal evaluation and risk-control framework.<br>本筆記將組織底層的**治理結構**（制度流程驅動 vs. 核心人物關係驅動）與個人的**角色定位**（交付型角色 vs. 校準型角色）交叉比對，建立一套通用評估與風險控管框架。  <br> ☑️ English ☑️ Chinese  |
 
 ## Environment Setup｜環境建置
 
@@ -118,7 +122,14 @@ Therefore, ARCI should be applied **adaptively**:
 * **Low maturity teams:** Use ARCI more explicitly to reduce ambiguity and clarify expectations.  
   **低成熟度團隊：** 明確使用 ARCI，以降低模糊性並釐清期望。
 * **High maturity Agile teams:** Use ARCI lightly or as a discussion tool, ensuring it does not undermine team autonomy or shared accountability.  
-  **高成熟度敏捷團隊：** 輕量使用 ARCI 或作為討論工具，避免影響團隊自主性與共同責任。
+  **高成熟度敏捷團隊：** 輕量使用 ARCI 或作為討論工具，避免影響團隊自主性與共同責任。   
+
+
+### Further Leaning｜延伸學習  
+
+| Series 系列 | Description 說明 |
+|:--|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/OpenCourseware/CorporateWorld/img/Corporate.png" width="200"></a> | [The "Inner Circle" Playbook Trilogy｜伯樂 × 千里馬 攻防三部曲](https://github.com/retamotome/SelfDirectedTraining/blob/main/OpenCourseware/CorporateWorld/README.md) <br>Decoding how traditional and multinational managers evaluate "insiders," how professionals maintain boundaries without taking sides or overexposing themselves, and how leaders partner with un-co-optable independent advisors.<br>拆解傳產與外商主管挑選「自己人」的真實盤算、部屬「不站隊／不交心」的生存邊界，以及如何與無法被收編的獨立軍師共舞。<br>☑️ Chinese Only  |
 
 ---
 

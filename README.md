@@ -31,7 +31,10 @@ This guide covers practical activities in software projects and software enginee
 
 For an introductory presentation, see:  
 入門介紹請參考：  
-[Agile and Software Engineering｜敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md)  
+| Video 影片 | Description 說明 |
+|:--|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/img/Thumbnail.png" width="200"></a> | [Agile and Software Engineering｜敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md) <br>Agile and Software Engineering Overview｜Processes, History, Scope, Comparisons, and Its Impact on Project Management and PDCA<br>敏捷與軟體工程全覽｜敏捷的流程、歷史、應用範圍與比較，以及它如何影響專案管理與PDCA。<br> ☑️ English ☑️ Chinese   |
+
 
 ## Key Project Phases｜專案主要階段
 
