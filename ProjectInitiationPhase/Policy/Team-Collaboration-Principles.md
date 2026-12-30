@@ -111,7 +111,7 @@ Challenge existing assumptions and constraints. Explore alternative perspectives
 * Consensus First.  
 優先尋求共識。    
 Decisions should be made through open discussion and mutual understanding. The goal is to reach a shared direction, not to impose personal preferences or rely solely on hierarchical authority.  
-決策應透過公開討論與相互理解，優先尋求團隊共識，而不是強加個人偏好或單純依賴職位權威。  
+決策應透過公開討論與相互瞭解，優先尋求團隊共識，而不是強加個人偏好或單純依賴職位權威。  
 
 * Understand Before Agreeing.  
 瞭解後再表態。  
@@ -126,7 +126,7 @@ If reasonable discussion does not lead to consensus, the team shall make the dec
 * Consensus Does Not Mean Unanimity.  
 共識不等於全員完全認同。     
 Consensus does not require everyone to consider a decision perfect. It means concerns have been heard, trade-offs are understood, and the team is willing to move forward with the decision.  
-共識並不代表每個人都認為決策完美，而是所有人的疑慮都已被聽見、取捨已被理解，且團隊願意共同執行。  
+共識並不代表每個人都認為決策完美，而是所有人的疑慮都已被聽見、取捨已被知悉，且團隊願意共同執行。  
 
 * Decisions Must Be Actionable.  
 決策必須能夠執行。  
