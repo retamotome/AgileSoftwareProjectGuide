@@ -1,62 +1,49 @@
 # Technical Governance Handbook for General & Smart Manufacturing Transformation <br>通用製造業與智慧製造轉型專案技術治理手冊  
+## Doc 05｜6 Anti-Risk Clauses for Statement of Work (SOW) (Gate 3)  <br>Doc 05｜SOW 6 大防雷條款   
 
 [![Organizational Governance × Role Positioning](../../img/TechnicalGovernance.png)](../../../README.md)  
 
-> **Document Purpose / 文件定位:**\
-> This handbook provides an end-to-end technical governance framework for AI, Digital Twin, and automation integration projects across **general and smart manufacturing environments**—spanning discrete assembly (EMS), precision machining, automotive components, and mixed-generation production lines. All checklists, RFP confirmation forms, exception specs, and SOW clauses are ready for immediate deployment in global or cross-border vendor engagements. Each document includes a tailored **Maturity Applicability & Calibration Matrix** at the end.\
-> *本手冊為**通用製造業與智慧製造轉型環境**（涵蓋離散組裝／EMS、精密機械、汽車零組件及跨世代混合產線）提供從初期廠商評估、高層對齊、RFP 招標、SOW 合約鎖死到最終 UAT 驗收的全生命週期技術治理框架。每份文件末均附有專屬的「不同製造業成熟度適用度與微調對照表」。*
+> **Document Purpose / 文件定位：**\
+> This handbook establishes an end-to-end technical governance and procurement risk-mitigation framework for AI, Digital Twin, and automation integration initiatives across **general and smart manufacturing environments**—spanning discrete assembly (EMS), precision machining, automotive components, and brownfield/greenfield mixed-generation shop floors. Drafted with **authoritative English engineering and contractual terminology as the primary language** alongside Taiwanese industrial Traditional Chinese, all checklists, RFP confirmation forms, exception state specifications, and SOW clauses are ready for immediate deployment in cross-border or Tier-1 SI engagements. Each document concludes with a tailored **Maturity Applicability & Calibration Matrix**.\
+> *本手冊為**通用製造業與智慧製造轉型環境**（涵蓋電子組裝／EMS、精密機械、汽車零組件及跨世代混合產線）建立全生命週期的技術治理與採購風險控管框架，涵蓋前期廠商技術評估、管理層對齊、RFP 招標規格鎖定、SOW 合約防雷條款及最終 UAT 穩定度驗收。全冊以**精準的英文工程與合約法務術語為主體**，輔以台灣製造業與系統整合（SI）實務繁體中文用語，可直接套用於跨國專案或一級系統整合商發包作業；每份文件末均附有專屬的「不同製造業成熟度適用度與參數微調對照表」。*
 
 ---
 
-## Doc 05｜6 Anti-Risk Clauses for Statement of Work (SOW) (Gate 3)  <br>SOW 6 大防雷條款   
+### 1. Interface Integration & OT/IT Preprocessing Boundary Clause <br>介面整合與前處理責任邊界條款
 
-### 1. Interface Integration & OT/IT Preprocessing Boundary Clause / 介面整合與前處理責任邊界鎖死條款
-
-> **English Clause (Primary):**\
 > *"The system interfaces delivered by Vendor shall encompass complete bidirectional data acquisition, PLC/CNC/MES protocol and schema transformation, missing-value exception handling, and automatic reconnection with Buyer's existing systems (`[List ERP/MES/SCADA/Machine Models]`). Except for items explicitly designated as Buyer Prerequisites herein, all adapters, edge collectors, middleware, and ETL scripts required for normal data flow shall be deemed part of the standard base scope, and Vendor shall not claim additional customization fees therefor."*\
-> **中文對照：**\
 > 「乙方交付之系統介面，須完整包含與甲方既有系統（`[列出 ERP/MES/SCADA/機台型號]`）之雙向資料擷取、協定與格式轉換、缺漏值異常處理及斷線自動重連機制。除本表明確列為甲方前置作業之項目外，所有為達成資料正常流轉所需之轉譯程式、邊緣採集器與中介層開發，均視為本合約標準交付範圍，乙方不得另行請求客製費用。」
 
-### 2. High-Mix & Shop-Floor Exception Base-Scope Inclusion Clause / 現場例外狀態納入標準交付條款
+### 2. High-Mix & Shop-Floor Exception Base-Scope Inclusion Clause <br>現場例外狀態納入標準交付條款
 
-> **English Clause (Primary):**\
 > *"The system's business logic shall fully incorporate state-machine handling and audit-logged manual override controls for all scenarios specified in Exhibit 'High-Mix & Shop-Floor Exception Scenarios' (including urgent order preemption, high-mix changeovers/FAI filtering, operator overrides, material lot substitution, cross-shift rollover, and edge sensor glitches). Such exception handling constitutes core baseline functionality and shall not be treated as a Change Request (CR)."*\
-> **中文對照：**\
 > 「本系統之業務邏輯設計，須完整涵蓋附件《多品種與產線高頻例外情境清單》所列之狀態處理與人工覆寫權限紀錄（Audit Log）。上述例外情境之狀態機處理屬核心功能，不得視為需求變更（Change Request）。」
 
-### 3. Mandatory Fail-Safe Decoupling & Station Bypass Clause / 系統降級與故障隔離強制條款
+### 3. Mandatory Fail-Safe Decoupling & Station Bypass Clause <br>系統降級與故障隔離強制條款
 
-> **English Clause (Primary):**\
 > *"The system shall employ a decoupled sidecar architecture equipped with a physical or logical bypass mechanism. In the event of service interruption, network latency exceeding `[X]` seconds, or anomalous outputs, the existing production line or station shall seamlessly revert to its original manual or legacy operating mode within **thirty (30) seconds** (or **under `500 ms`** for inline Takt-critical interlock stations) without Takt-time bottlenecks or loss of baseline production data. Final acceptance shall require passing a live destructive test involving physical network disconnection and forced service termination."*\
-> **中文對照：**\
 > 「本系統須採用與既有生產控制系統解耦之外掛架構，並具備實體或邏輯旁路（Bypass）機制。當本系統發生服務中斷、網路延遲超過 `[X]` 秒或輸出異常時，既有產線或工站須能於 **30 秒內**（高速在線聯鎖工站須於 **`500 ms` 內**）無縫退回原手動或舊系統模式，且不得造成節拍堵塞或既有生產資料遺失。驗收時須通過現場拔除網路線及強制停止服務之破壞性測試。」
 
-### 4. Unattended 30-Day Continuous Run & Baseline UAT Clause / 無駐點連續運作與基線驗收條款
+### 4. Unattended 30-Day Continuous Run & Baseline UAT Clause <br>無駐點連續運作與基線驗收條款
 
-> **English Clause (Primary):**\
 > *"Final User Acceptance Testing (UAT) shall be benchmarked against the pre-deployment baseline metrics mutually signed off prior to contract execution (`[Insert Current Defect Rate / OEE / Changeover Time / False-Alarm Rate]`). Vendor's system must operate continuously and stably on live production lines for **thirty (30) consecutive working days** with **zero on-site presence or remote manual parameter tuning by Vendor personnel**, while achieving `[Insert 2–3 Quantitative KPIs]`, to be deemed accepted."*\
-> **中文對照：**\
 > 「本案最終驗收（UAT）須以簽約前雙方確認之基準數據（Baseline：`[填入現行不良率/OEE/換線工時/誤報率]`）為對照基礎。乙方系統須在**完全無乙方工程師駐點或遠端人工干預調參**之條件下，於真實產線連續穩定運作 **30 個工作天**，且達成 `[列出 2–3 項具體量化指標]`，方視為驗收合格。」
 
-### 5. Change Request (CR) Rate Cap & Implied Inclusion Clause / 需求變更費率封頂與默認包含原則
+### 5. Change Request (CR) Rate Cap & Implied Inclusion Clause <br>需求變更費率封頂與默認包含原則
 
-> **English Clause (Primary):**\
 > *"All reasonable technical implementation details necessary to achieve the agreed business objectives shall constitute Vendor's implied obligations even if not verbatim specified in the technical specifications. Any verified out-of-scope Change Request (CR) initiated by Buyer shall be priced strictly according to Exhibit 'Fixed Man-Day Rate Card', subject to a maximum effort variance cap of `15%` above the baseline estimate, and shall require Buyer's prior written authorization before execution."*\
-> **中文對照：**\
 > 「凡為達成合約約定之業務目標所必須之合理技術實作細節，縱未逐字載明於規格書，仍屬乙方當然履行義務。若確屬甲方新增之額外功能需求（CR），其計價須依本合約附件《固定人天費率表》計算，且單一變更案之工時上限不得超過預估基準之 `15%`，並須經甲方書面簽核後方得施作。」
 
-### 6. Autonomous O&M Decoupling & Holdback Release Clause / 自主維運解耦與內部人員獨立實測尾款條款
+### 6. Autonomous O&M Decoupling & Holdback Release Clause <br>自主維運解耦與內部人員獨立實測尾款條款
 
-> **English Clause (Primary):**\
 > *"Vendor shall deliver a complete white-box configuration interface, database schema documentation, and O&M manuals enabling Buyer's engineers—without modifying core algorithm source code—to independently add equivalent machine nodes, import new SKU/recipe parameters, adjust alert thresholds, and trigger model retraining. **Release of the final holdback payment (`20%–30%` of contract value) shall be contingent upon Buyer's internal personnel independently completing one such configuration change test solely using the delivered manuals without Vendor assistance.**"*\
-> **中文對照：**\
-> 「乙方須交付完整之白盒參數設定介面、資料庫結構說明書（Schema）及維運操作手冊，確保甲方工程師無需修改核心演算法原始碼，即可獨立完成『新增同類機台節點』、『匯入新料號／配方參數』、『調整告警閾值』及『執行模型重新訓練』。**尾款（最後 `20%–30%`）之請款前提，包含由甲方內部人員在無乙方協助下，依交付手冊獨立完成一次上述變更實測。**」
+> 「乙方須交付完整之白盒參數設定介面、資料庫結構說明書（Schema）及維運操作手冊，確保甲方工程師無需修改核心演算法原始碼，即可獨立完成『新增同類機台節點』、『匯入新料號／配方參數』、『調整告警閾值』及『執行模型重新訓練』。**尾款留置金（最後 `20%–30%`）之請款前提，包含由甲方內部人員在無乙方協助下，依交付手冊獨立完成一次上述變更實測。**」
 
-### Doc 05 Applicability & Calibration by Manufacturing Maturity / Doc 05 不同製造業成熟度的適用度與微調對照
+### Doc 05 Applicability & Calibration by Manufacturing Maturity <br>Doc 05 不同製造業成熟度的適用度與微調對照
 
-| Manufacturing Maturity Tier / 製造業成熟度類型 | Applicability / 適用度 | Must-Have Clauses / 絕不可刪減的核心條款 | Calibration & Adjustments / 微調重點 |
+| Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Must-Have Clauses <br>絕不可刪減的核心條款 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
-| **Traditional Manufacturing**<br>*傳統製造業（金屬加工、塑膠、紡織、食品、化工）* | **100% Direct Use**<br>*100% 原封不動適用* | Clauses 1, 2, 4, 6 (ETL ownership, shop-floor exceptions, 30-day unattended run, autonomous O&M test).<br>*全數保留，特別是第 1、2、4、6 條。* | Use verbatim; retain **30-second fallback** in Clause 3 and **20%–30% holdback** in Clause 6.<br>*逐字沿用；保留第 3 條「30 秒降級」與第 6 條「20%–30% 尾款實測」。* |
+| **Traditional Manufacturing**<br>*傳統製造業（金屬加工、塑膠射出、紡織、食品、化工）* | **100% Direct Use**<br>*100% 原封不動適用* | Clauses 1, 2, 4, 6 (ETL ownership, shop-floor exceptions, 30-day unattended run, autonomous O&M test).<br>*全數保留，特別是第 1、2、4、6 條。* | Use verbatim; retain **30-second fallback** in Clause 3 and **20%–30% holdback** in Clause 6.<br>*逐字沿用；保留第 3 條「30 秒降級」與第 6 條「20%–30% 尾款實測」。* |
 | **Discrete Assembly / EMS / Auto Parts**<br>*電子組裝／EMS／汽車零組件（高節拍、多品種）* | **95% High Fit**<br>*95% 高度適用* | Clauses 2, 3, 4, 6 (High-mix exceptions, $< 500\text{ ms}$ station bypass, 30-day run, SKU recipe import test).<br>*重點保留第 2、3、4、6 條。* | Enforce the **`< 500 ms` inline interlock bypass** option in Clause 3 and specify **new SKU recipe import** in Clause 6.<br>*啟用第 3 條「**$< 500\text{ ms}$** 在線聯鎖旁路」，並在第 6 條明確要求「匯入新料號配方實測」。* |
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Clauses 1, 3, 5, 6 (Controller protocol adapters, hardware safety bypass, CR cap, node expansion test).<br>*重點保留第 1、3、5、6 條。* | Add **ISO 10218 / Machine Safety E-Stop Priority** wording to Clause 3.<br>*在第 3 條補充「硬體急停（E-Stop）與安全門聯鎖最高優先權」文字。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **75% Selective Use**<br>*75% 選擇性適用* | Clauses 3, 4, 5, 6 (Zero-scrap bypass, 30-day fab run, CR rate cap, autonomous rule config).<br>*重點保留第 3、4、5、6 條。* | Narrow Clause 1 to **SECS/GEM API integration only** and add a **Scrap / Lot-Loss Liability Cap** clause.<br>*將第 1 條限縮為「SECS/GEM 介面串接」，並增訂「晶圓／批次報廢賠償責任條款」。* |
