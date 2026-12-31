@@ -11,6 +11,22 @@ This phase focuses on defining clear, testable business requirements and prepari
 Teams should establish acceptance criteria early and use Behavior-Driven Development (BDD) practices to keep requirements aligned with business goals.  
 團隊應及早建立驗收標準（Acceptance Criteria），並採用行為驅動開發（BDD）實務，以確保需求與商業目標保持一致。    
 
+## Prerequisites ｜ 前置條件
+
+For more background, see:  
+更多背景知識請參考：
+- [Agile and Software Engineering 敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md)
+- [How To Run a Design Thinking Workshop](https://facilitator.com/blog/how-to-run-a-design-thinking-workshop)  
+
+
+## Guidance ｜ 指引
+
+| Video 影片 | Description 說明 |
+|:--|:----------|
+| <a href="https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md" target="_blank"><image src="https://github.com/retamotome/SelfDirectedTraining/raw/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/img/Thumbnail.png" width="200"></a> | [Business Requirement Definition｜商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md) <br>From Concepts to Practice: A Complete Guide!<br>從觀念到實務．完全攻略！<br>☑️ English ☑️ Chinese   |
+
+### Writing Business Requirements ｜ 撰寫商業需求  
+
 > [!important]  
 > * **Business focus only**: The Business Development Phase deliberately excludes technical design or implementation details.  
   **僅聚焦商業面**：本階段刻意排除技術設計與實作細節。  
@@ -21,21 +37,8 @@ Teams should establish acceptance criteria early and use Behavior-Driven Develop
 > * **Define “what” and “why”**: Teams should describe desired outcomes and business value, avoiding “how” the solution will be implemented.  
   **定義「做什麼」與「為什麼」**：團隊應描述期望成果與商業價值，避免說明「如何實作」。  
 > * **Flexibility preserved**: Keeping requirements non-technical ensures alignment with stakeholders and allows freedom in exploring technical solutions later.  
-  **保留彈性**：維持需求的非技術性可確保與利害關係人對齊，並讓後續技術解法保有彈性。  
-
-
-## Prerequisites ｜ 前置條件
-
-For more background, see:  
-更多背景知識請參考：
-- [Agile and Software Engineering 敏捷與軟體工程全覽](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-11-09_AgileProjectMgt/README.md)
-- [Business Requirement Definition 商業需求定義](https://github.com/retamotome/SelfDirectedTraining/blob/main/AgileSoftwareEngineering/2025-12-08_BusinessReqDef/README.md)  
-- [How To Run a Design Thinking Workshop](https://facilitator.com/blog/how-to-run-a-design-thinking-workshop)  
-
-
-## Guidance ｜ 指引
-
-### Writing Business Requirements ｜ 撰寫商業需求  
+  **保留彈性**：維持需求的非技術性可確保與利害關係人對齊，並讓後續技術解法保有彈性。    
+  
 
 For guidance on writing requirements, see [Writing Requirements Effectively](./BusinessRequirementDefinition/Writing-Requirements-Effectively.md).   
 關於撰寫需求的實作指引，請參閱 [撰寫需求的高效方法](./BusinessRequirementDefinition/Writing-Requirements-Effectively.md)。   
