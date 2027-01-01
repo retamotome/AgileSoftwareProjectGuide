@@ -30,7 +30,7 @@
 
 | Industry / Scenario<br>*產業與應用情境* | Applicability<br>*適用程度* | Key Focus & Calibration Adjustments<br>*導入重點與參數微調建議* |
 | :--- | :--- | :--- |
-| **Banking, Insurance & FinTech**<br>*銀行、保險與金融科技（如 AI 核保、反洗錢、智能客服）* | **Highly Recommended**<br>*高度適用（必備）* | Emphasize **Item 1 (RBAC/Data Privacy)** and **Item 2 (Immutable Audit Trail)** to satisfy FSC (金管會) regulatory audits; set Item 3 fallback latency threshold strictly to $\le 3\text{s}$.<br>*重點綁定 **第 1 項（權限與個資遮罩）** 與 **第 2 項（不可篡改稽核軌跡）** 以符合金管會合規稽核要求；第 3 項備援延遲容忍度建議設為 $\le 3$ 秒。* |
+| **Banking, Insurance & FinTech**<br>*銀行、保險與金融科技（如 AI 核保、反洗錢、智能客服）* | **Highly Recommended**<br>*高度適用（必備）* | Emphasize **Item 1 (RBAC/Data Privacy)** and **Item 2 (Immutable Audit Trail)** to satisfy FSC (金管會) regulatory audits; set Item 3 fallback latency threshold strictly to $\le 3\text{s}$.<br>*重點綁定 **第 1 項（權限與個資遮罩）** 與 **第 2 項（不可篡改稽核軌跡）** 以符合金管會合規稽核要求；第 3 項備援延遲容忍度建議設為* $\le 3$ *秒。* |
 | **Healthcare & Hospital IT (HIS)**<br>*醫療體系與醫院資訊系統（如臨床輔助決策、排程）* | **Highly Recommended**<br>*高度適用（必備）* | Prioritize **Item 2 (Physician HITL Override)** and **Item 3 (30s Fallback)** so clinical workflows never stall; ensure HL7/FHIR schema mapping is explicitly covered in Item 1.<br>*優先確保 **第 2 項（醫師人工覆寫權）** 與 **第 3 項（30 秒切換回原 HIS 流程）** ，絕不干擾臨床醫療節奏；第 1 項須明確包含 HL7/FHIR 介面映射。* |
 | **E-Commerce, Retail & Logistics**<br>*電商、零售與供應鏈物流（如動態定價、WMS 智慧派工）* | **Recommended**<br>*高度適用* | Anchor **Item 4 (Peak UAT)** specifically across major promotional spikes (e.g., Double 11 / 618) rather than standard business days.<br>*將 **第 4 項（高峰期驗收）** 精準鎖定在雙 11、618 或週年慶等促銷高峰期，而非一般平淡營業日。* |
 | **Pure Out-of-the-Box SaaS (No SI Customization)**<br>*純標準化 SaaS 訂閱（無任何客製或跨系統串接）* | **Low / Skip**<br>*低度適用（建議精簡）* | Skip Items 1–4 if no internal system integration is required; retain only **Item 5 (Renewal Cap)** and **Item 6 (Data Export Portability)**.<br>*若無跨系統串接與客製，可略過第 1～4 項；僅保留 **第 5 項（續約漲幅上限）** 與 **第 6 項（退場資料匯出權）** 即可。* |
@@ -41,44 +41,32 @@
 
 ### 1. Integration, IAM & Data Migration Boundary Clause <br>介面整合、權限對齊與資料移轉責任條款
 
-> **English Clause (Primary):**\
 > *"Vendor's deliverables shall encompass complete bidirectional API integration, Role-Based Access Control (RBAC/SSO) synchronization, historical data cleansing/mapping, and retry mechanisms with Buyer's existing core systems (`[List ERP/CRM/Core/SSO]`). Except for items explicitly designated as Buyer Prerequisites herein, all adapters, middleware, and ETL pipelines required for compliant data flow shall be deemed part of the standard base scope, and Vendor shall not claim additional customization fees therefor."*\
-> **中文條文（對照）：**\
 > 「乙方（廠商）交付之系統須完整包含與甲方既有核心系統（`[列出 ERP/CRM/Core/SSO]`）之雙向 API 串接、帳號權限同步（RBAC/SSO）、歷史資料清洗映射及異常重試機制。除本表明確列為甲方前置作業之項目外，所有為達成資料正常流轉與合規稽核所需之轉譯程式與中介層開發，均視為本合約標準交付範圍，乙方不得另行請求客製費用。」
 
 ### 2. Business Edge Cases & Human-in-the-Loop (HITL) Clause <br>「業務高頻例外與人工覆核」納入標準交付條款
 
-> **English Clause (Primary):**\
 > *"The system's business logic shall fully incorporate state-machine handling and immutable audit logging for all scenarios specified in Exhibit 'Enterprise High-Frequency Business Edge Cases' (including VIP priority overrides, cross-period accounting reversals, human-in-the-loop sign-offs, and multi-currency/tax rules). Such exception handling constitutes core baseline functionality and shall not be treated as a Change Request (CR)."*\
-> **中文條文（對照）：**\
 > 「本系統之業務邏輯設計，須完整涵蓋附件《企業高頻業務例外清單》所列之 `[如：VIP 急件插單、跨期會計沖銷、人工覆核覆寫、多幣別稅率切換等]` 狀態處理與不可篡改之稽核軌跡（Audit Log）。上述例外情境之狀態機處理屬核心功能，不得視為需求變更（Change Request）。」
 
 ### 3. Core Workflow Isolation & 30-Second Bypass Clause <br>核心業務隔離與 30 秒備援機制（Fail-safe）強制條款
 
-> **English Clause (Primary):**\
 > *"The system shall employ a decoupled sidecar architecture equipped with logical bypass and circuit-breaker mechanisms. In the event of service interruption, API latency exceeding `[X]` seconds, or anomalous outputs, Buyer's core transaction/approval workflows shall seamlessly revert to legacy rule-engine or manual review modes within **thirty (30) seconds** without stalled transactions or data loss. Final acceptance shall require passing a live simulated outage and forced service termination test."*\
-> **中文條文（對照）：**\
 > 「本系統須採用與既有核心交易／審批系統解耦之外掛架構（Sidecar），並具備邏輯繞道（Bypass）與熔斷（Circuit Breaker）機制。當本系統發生服務中斷、API 延遲超過 `[X]` 秒或輸出異常時，既有業務系統須能於 **30 秒內無縫切換回原人工審核或舊規則引擎模式**，不得造成交易失效或資料遺失。驗收時須通過模擬斷線及強制停服之破壞性測試。」
 
 ### 4. Unattended 30-Business-Day Peak & Baseline UAT Clause <br>「無駐點連續 30 個營業日（含高峰期）」基線驗收條款
 
-> **English Clause (Primary):**\
 > *"Final User Acceptance Testing (UAT) shall be benchmarked against the pre-deployment baseline metrics mutually signed off prior to contract execution (`[Insert Current Turnaround Time / Error Rate / Manual Review Ratio]`). Vendor's system must operate continuously and stably in live production for **thirty (30) consecutive business days (spanning at least one month-end closing or peak business cycle)** with **zero on-site presence or remote manual parameter tuning by Vendor personnel**, while achieving `[Insert 2–3 Quantitative KPIs]`, to be deemed accepted."*\
-> **中文條文（對照）：**\
 > 「本案最終驗收（UAT）須以簽約前雙方確認之基準數據（Baseline：`[填入現行處理時效/誤判率/人工覆核比例]`）為對照基礎。乙方系統須在**完全無乙方工程師駐點或遠端人工干預校正**之條件下，於真實業務環境連續穩定運作 **30 個營業日（須涵蓋至少一次月底結算或業務高峰期）**，且達成 `[列出 2–3 項具體量化指標]`，方視為驗收合格。」
 
 ### 5. Change Request (CR) & SaaS Renewal Cap Clause <br>需求變更（CR）與續約價格上限條款
 
-> **English Clause (Primary):**\
 > *"All reasonable technical implementation details necessary to achieve the agreed business objectives shall constitute Vendor's implied obligations even if not verbatim specified in the specifications. Verified out-of-scope CRs shall be priced per Exhibit 'Fixed Man-Day Rate Card' with a `15%` effort variance cap. Where software subscriptions apply, annual renewal fee increases for three (3) years post-initial term shall be capped at `5%` year-over-year."*\
-> **中文條文（對照）：**\
 > 「凡為達成合約約定之業務目標所必須之合理技術實作細節，縱未逐字載明於規格書，仍屬乙方當然履行義務。確屬甲方新增之額外功能需求（CR），依附件《固定人天費率表》計價且單案工時上限不超過預估基準之 `15%`；若本案包含軟體訂閱授權，合約期滿後連續 3 年之續約年費漲幅上限不得超過前一年費用之 `5%`。」
 
 ### 6. Autonomous Config, Holdback Test & Data Exit Clause <br>自主配置解耦、尾款實測與資料可攜權（Exit）條款
 
-> **English Clause (Primary):**\
 > *"Vendor shall deliver a white-box rule/threshold/prompt configuration UI, data dictionary, and O&M manuals enabling Buyer's staff—without modifying core source code—to independently update business rules and trigger model updates. **Release of the final holdback (`20%–30%`) shall be contingent upon Buyer's personnel independently completing one configuration change test using the delivered manuals without Vendor assistance.** Upon contract termination for any reason, Vendor shall export all Buyer business data, logs, and tuned parameters in open standard formats (CSV/JSON/Parquet) within 15 business days at zero cost."*\
-> **中文條文（對照）：**\
 > 「乙方須交付完整之白盒業務規則／閾值／Prompt 設定介面、資料字典（Data Dictionary）及維護手冊，確保甲方人員無需修改核心原始碼即可獨立調整業務規則與觸發模型更新。**尾款（最後 20%–30%）之請款前提，包含由甲方人員在無乙方協助下，依手冊獨立完成一次規則變更實測。** 此外，無論因何種原因終止合約，乙方須於 15 個營業日內以通用標準格式（如 CSV/JSON/Parquet）無償完整匯出甲方所有業務資料、日誌及微調參數。」
 
 ### Industry & Scenario Applicability Matrix (Module A-2) <br>產業與情境適用建議表
