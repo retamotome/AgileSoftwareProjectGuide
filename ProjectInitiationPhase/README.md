@@ -42,7 +42,7 @@ The initiation phase establishes the foundation for a successful Agile software 
 
 | Handbook 手冊 | Description 說明 | 
 |:-----|:-------|
-| <a href="./Governance/Technical%20Governance/README.md" target="_blank"><image src="./Governance/img/TechnicalGovernance.png" width="200"></a> | [Technical Governance & Vendor Risk Mitigation Handbooks <br>技術治理與廠商風險控管手冊](./Governance/Technical%20Governance/README.md) <br>This governance suite is a practical, end-to-end operational toolkit designed to bridge the gap between executive vision and engineering reality in digital transformation, AI, and enterprise system integration projects. Rather than relying on abstract project management theory, these two handbooks provide concrete checklists, contractual guardrails, negotiation playbooks, and objective acceptance metrics to prevent scope creep, vendor lock-in, and "demo-ware" failures.<br>本套技術治理文件是一組兼具實務性與全生命週期視角的營運工具，旨在消弭數位轉型、AI 導入與企業系統整合專案中「高階管理層願景」與「底層工程實務」之間的落差。本系列不涉及抽象的專案管理理論，而是直接提供可執行的檢核表、合約工作說明書（SOW）風險防範條款、議價談判應對策略以及客觀驗收指標，協助專案團隊於簽約前明確界定技術範圍，有效防範無限期追加客製費用、廠商綁定（Vendor Lock-in）以及「概念驗證展示成功、正式上線無法運作」之專案風險。  <br>☑️ English ☑️ Chinese  |
+| <a href="./Governance/Technical%20Governance/README.md" target="_blank"><image src="./Governance/img/TechnicalGovernance.png" width="200"></a> | [Technical Governance & Vendor Risk Mitigation Handbooks <br>技術治理與廠商風險控管手冊](./Governance/Technical%20Governance/README.md) <br>☑️ English ☑️ Chinese  |
 
 ## Environment Setup｜環境建置
 
