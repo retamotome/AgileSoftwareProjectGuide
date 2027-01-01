@@ -1,7 +1,7 @@
 # Technical Governance Handbook for General & Smart Manufacturing Transformation <br>通用製造業與智慧製造轉型專案技術治理手冊  
 ## Doc 04｜High-Mix & Shop-Floor Exception Scenarios (Gate 2–3 Exhibit) <br>Doc 04｜多品種與產線高頻例外情境清單   
 
-[![Organizational Governance × Role Positioning](../../img/TechnicalGovernance.png)](../../../README.md)  
+[![Organizational Governance × Role Positioning](../../img/TechnicalGovernance.png)](../README.md)  
 
 > **Document Purpose / 文件定位：**\
 > This handbook establishes an end-to-end technical governance and procurement risk-mitigation framework for AI, Digital Twin, and automation integration initiatives across **general and smart manufacturing environments**—spanning discrete assembly (EMS), precision machining, automotive components, and brownfield/greenfield mixed-generation shop floors. Drafted with **authoritative English engineering and contractual terminology as the primary language** alongside Taiwanese industrial Traditional Chinese, all checklists, RFP confirmation forms, exception state specifications, and SOW clauses are ready for immediate deployment in cross-border or Tier-1 SI engagements. Each document concludes with a tailored **Maturity Applicability & Calibration Matrix**.\
@@ -29,7 +29,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 
 * **Trigger Scenario / 現場觸發情境:** During daily warm-up, tooling/fixture changeovers, or NPI/first-article runs (FAI), the first $N$ units or $M$ minutes represent thermal/mechanical stabilization and setup tuning, where parameter drift and setup scrap are expected rather than process failures. <br>*每日開機暖機、換模換線或新產品導入／首件檢驗（NPI／FAI）時，前 $N$ 件產出或前 $M$ 分鐘屬於機台熱穩定與調機階段，其數據波動與調機損耗屬預期內消耗。*
 * **Required System Behavior / 系統必須執行的行為:**
-  * Provide a configurable `Setup / Trial / FAI Mode` toggle or automated rule (triggered by MES changeover status, duration, or first-piece count) accessible to line leaders/engineers. <br>*提供可由現場領班、工程師設定或與 MES 換線狀態聯動的「試產／首件模式」規則。*
+  * Provide a configurable `Setup / Trial / FAI Mode` toggle or automated rule (triggered by MES changeover status, duration, or first-piece count) accessible to line leaders/engineers. <br>*提供可由現場組長、工程師設定或與 MES 換線狀態聯動的「試產／首件模式」規則。*
   * Continue logging high-frequency telemetry for engineering analysis while **excluding units from official yield/OEE KPI penalties and suppressing line-stoppage alarms**. <br>*此模式下照常收集高頻數據供製程工程分析，但**不計入正式良率／OEE 扣分，亦不觸發產線異常停機警報**。*
 * **Acceptance Test / 驗收測試條件:** Switch to `Trial / FAI Mode` and inject out-of-spec simulated data; verify `Trial` status display and alert suppression, followed by immediate alert restoration upon switching back to `Mass Production Mode`. <br>*切換至試產模式並輸入超標模擬數據，確認顯示「試產中」且未觸發正式警報；切回「量產模式」後立即恢復正常預警。*
 
@@ -61,7 +61,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 
 * **Trigger Scenario / 現場觸發情境:** Transient OT network drops, loose sensor connectors causing single-point spikes, high-frequency sampling jitter, or scheduled 30-minute upstream ERP/MES maintenance windows. <br>*廠區 OT 網路瞬間閃斷、感測器接頭鬆動導致單筆雜訊跳動，或上游 ERP/MES 例行歲修離線 30 分鐘後重新連線。*
 * **Required System Behavior / 系統必須執行的行為:**
-  * Include signal filtering and local edge buffering: auto-reconnect on dropouts $< [X]$ seconds; for dropouts $> [X]$ seconds, raise a `Sensor / PLC Offline` alert and halt AI inference for that machine (strictly prohibiting forward-filling stale values). <br>*內建訊號濾波與邊緣本地緩衝（Local Buffer）：斷訊低於 `[X]` 秒自動重連；超過 `[X]` 秒發出「感測器／PLC 離線」告警並暫停該機台 AI 推論（嚴禁用前一筆舊數據無限複製硬算）。*
+  * Include signal filtering and local edge buffering: auto-reconnect on dropouts $< [X]$ seconds; for dropouts $> [X]$ seconds, raise a `Sensor / PLC Offline` alert and halt AI inference for that machine (strictly prohibiting forward-filling stale values). <br>*內建訊號濾波與邊緣本地緩衝（Local Buffer）：斷訊低於 `[X]` 秒自動重連；超過 `[X]` 秒發出「感測器／PLC 離線」警報並暫停該機台 AI 推論（嚴禁用前一筆舊數據無限複製估算）。*
   * Automatically flush buffered edge telemetry and reconcile timestamps once upstream ERP/MES connectivity is restored. <br>*外部系統恢復連線後，自動依時間戳記完成歷史佇列補傳與資料對齊。*
 * **Acceptance Test / 驗收測試條件:** Physically unplug the edge gateway network cable for 5 minutes and reconnect; verify zero local data loss, automatic backfill, and explicit `Signal Lost / Inference Paused` status during the outage. <br>*實際拔除邊緣閘道器網路線 5 分鐘後插回，確認本地數據未遺失、恢復連線後自動補齊，且斷線期間明確顯示「訊號中斷／暫停推論」。*
 

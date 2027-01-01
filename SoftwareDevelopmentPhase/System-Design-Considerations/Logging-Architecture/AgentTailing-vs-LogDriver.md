@@ -55,7 +55,7 @@ This design separates log generation from log delivery. Docker only needs to wri
 此設計將「日誌產生」與「日誌傳輸」分離。Docker 只需負責本地寫入，Fluent Bit 則獨立負責轉送。
 
 Because Fluent Bit supports disk-based buffering and retry mechanisms, logs remain safe even if the pipeline is temporarily unavailable. Additionally, logs stay accessible on the host system, which simplifies debugging and operational troubleshooting.  
-由於 Fluent Bit 支援磁碟緩衝與重試機制，即使管線短暫不可用，日誌仍可安全保留。此外，日誌仍存在於主機上，有助於除錯與維運排查。
+由於 Fluent Bit 支援磁碟緩衝與重試機制，即使管線短暫不可用，日誌仍可安全保留。此外，日誌仍存在於主機上，有助於除錯與維護排查。
 
 
 
@@ -113,7 +113,7 @@ Docker log drivers provide a simple and low-latency solution by streaming logs d
 Docker log driver 提供簡單且低延遲的解法，但會帶來高度耦合與較低的容錯能力。
 
 In contrast, Fluent Bit tailing adds an extra layer but delivers significantly stronger reliability, buffering, and operational flexibility.  
-相比之下，Fluent Bit tailing 雖增加一層架構，但能大幅提升可靠性、緩衝能力與維運彈性。
+相比之下，Fluent Bit tailing 雖增加一層架構，但能大幅提升可靠性、緩衝能力與維護彈性。
 
 For production environments where log durability and failure handling are critical, the agent-based tailing approach is generally preferred.  
 在重視日誌可靠性與異常處理的生產環境中，通常會優先選擇代理式（Agent-based）tailing 架構。

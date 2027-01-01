@@ -14,7 +14,7 @@ For equipment control systems such as EFEM controllers, robot controllers, PLC g
 對於 EFEM Controller、Robot Controller、PLC Gateway 與各類工業設備控制器而言，診斷系統的目標並非保存所有執行細節，而是在異常發生前後保留足夠的系統事件歷程，協助工程師快速還原問題情境並找出根因。   
 
 This document defines an event-based diagnostic framework that combines Event Ring Buffers, Flash Journaling, Runtime Diagnostic Control, CRC protection, power-failure recovery, and wear-leveling mechanisms to provide a reliable and maintainable diagnostic infrastructure.   
-本文件定義一套以 Event 為核心的診斷框架，整合 Event Ring Buffer、Flash Journal、動態診斷控制、CRC 保護、掉電復原以及 Wear Leveling 等機制，以建立高可靠度且適合長期維運的 MCU 診斷系統。   
+本文件定義一套以 Event 為核心的診斷框架，整合 Event Ring Buffer、Flash Journal、動態診斷控制、CRC 保護、掉電復原以及 Wear Leveling 等機制，以建立高可靠度且適合長期維護的 MCU 診斷系統。   
 
 > [!important]  
 > Please note that the Diagnostic Framework is intended for use in [Manual Mode](../System-Mode-and-State.md#manual-mode-operator-control--手動模式操作員控制) only. It should not be enabled in [Running Mode](../System-Mode-and-State.md#running-mode-auto-operation--運行模式自動運轉), as [logging](README.md) is active during operation and may lead to unexpected behavior, performance impact, or conflicts with the diagnostic mechanism.   
@@ -50,7 +50,7 @@ This framework adopts an event-oriented approach rather than a trace-oriented ap
 Trace 資訊雖然有助於開發階段除錯，但在正式產品中通常會造成過多資源消耗與效能負擔。   
 
 Instead of recording every function call or variable update, the framework records significant operational events such as state transitions, alarms, communication failures, startup sequences, and operator actions.   
-因此，本架構不記錄每一次函式呼叫或變數變化，而是記錄具有診斷價值的重要事件，例如狀態切換、設備告警、通訊異常、系統啟動流程以及操作指令等。   
+因此，本架構不記錄每一次函式呼叫或變數變化，而是記錄具有診斷價值的重要事件，例如狀態切換、設備警報、通訊異常、系統啟動流程以及操作指令等。   
 
 ## Trace and Diagnostic Architecture | 追蹤 與 診斷 架構   
 
@@ -712,7 +712,7 @@ The `timestamp` field records the timestamp of the first event stored within the
 `timestamp` 欄位記錄該頁面第一筆事件的時間資訊。   
 
 This information is primarily intended for human-readable diagnostics, event analysis, timeline reconstruction, and maintenance investigations. It enables service engineers to correlate journal data with external system events, alarms, production logs, or operator activities.   
-此欄位主要用於事件分析、時間軸重建、故障調查以及維護記錄顯示。透過 Timestamp，工程師可將 Journal 內容與設備告警、生產紀錄或操作紀錄進行時間關聯分析。   
+此欄位主要用於事件分析、時間軸重建、故障調查以及維護記錄顯示。透過 Timestamp，工程師可將 Journal 內容與設備警報、生產紀錄或操作紀錄進行時間關聯分析。   
 
 Timestamp information should not be used as the primary ordering mechanism during journal recovery.   
 由於 Timestamp 可能受到 RTC 重設或時間校正影響，因此不建議作為 Journal Recovery 的主要排序依據。   

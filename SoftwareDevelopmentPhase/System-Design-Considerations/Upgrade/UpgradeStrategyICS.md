@@ -81,7 +81,7 @@ The most important distinction between IT and industrial upgrade strategies is t
 IT 系統與工業控制系統的升級策略最大的差異，在於兩者追求的目標不同。IT 系統重視服務持續可用性，而工業控制系統則更重視設備安全性、系統行為可預測性、設備狀態一致性以及快速復原能力。   
 
 For equipment control platforms such as EFEM systems, robot controllers, and factory automation solutions, a hybrid model is generally the most appropriate architecture. Critical control services should follow offline upgrade procedures with strict validation and rollback mechanisms, while auxiliary services may adopt modern online deployment techniques to improve flexibility and operational efficiency.   
-對於 EFEM、機器人控制系統及工廠自動化平台而言，最適合的架構往往是混合式升級模式。設備核心控制服務應採用具備嚴格驗證機制與完整 Rollback 流程的 Offline Upgrade；而監控、管理與報表等周邊服務則可導入現代化 Online Upgrade 技術，以兼顧系統安全性、可用性與維運效率。   
+對於 EFEM、機器人控制系統及工廠自動化平台而言，最適合的架構往往是混合式升級模式。設備核心控制服務應採用具備嚴格驗證機制與完整 Rollback 流程的 Offline Upgrade；而監控、管理與報表等周邊服務則可導入現代化 Online Upgrade 技術，以兼顧系統安全性、可用性與維護效率。   
 
 ---
 

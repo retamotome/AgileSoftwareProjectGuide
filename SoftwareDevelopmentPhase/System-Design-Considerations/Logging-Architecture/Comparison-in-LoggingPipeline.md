@@ -70,7 +70,7 @@ Relational databases rely on **ACID transactions**, which increase overhead and 
 
 關聯式資料庫依賴 **ACID 交易保證**，但在高頻日誌寫入情境下會帶來較高延遲與效能成本。
 
-**Operational Limitations | 維運上的限制**
+**Operational Limitations | 運作上的限制**
 
 | Requirement<br>需求         | DB Limitation<br>資料庫限制    |
 | ------------------- | ---------------------------- |

@@ -33,7 +33,7 @@ Both the [Business Development Phase](../../BusinessDevelopmentPhase/README.md) 
 2.  Collect and analyze considerations not only from customers and stakeholders, but also from our organization, competitors, partners, regulatory constraints, and market conditions.  
 蒐集並分析不僅來自客戶與利害關係人的考量，也包含組織本身、競爭對手、合作夥伴、法規限制以及市場環境等相關因素。  
 3.  Integrate all identified considerations, evaluate business value against development and operational costs, and refine the solution scope to maximize return on investment (ROI) throughout the entire product lifecycle.  
-整合所有已識別的考量因素，評估商業價值與開發、維運成本之間的平衡，並根據整體產品生命週期的投資報酬率（ROI）來調整與收斂產品範圍。  
+整合所有已識別的考量因素，評估商業價值與開發、維護成本之間的平衡，並根據整體產品生命週期的投資報酬率（ROI）來調整與收斂產品範圍。  
 
 System analysis is not merely a process of translating customer requests into technical specifications. It requires balancing business objectives, stakeholder expectations, market competitiveness, technical feasibility, risks, and lifecycle costs to determine the most valuable and sustainable solution.  
 系統分析不只是將客戶需求轉換成技術規格的過程，更需要在商業目標、利害關係人期望、市場競爭力、技術可行性、風險以及生命週期成本之間進行權衡，以找出最具價值且可持續發展的解決方案。  

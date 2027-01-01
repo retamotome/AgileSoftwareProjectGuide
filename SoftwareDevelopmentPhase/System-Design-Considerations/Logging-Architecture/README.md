@@ -17,7 +17,7 @@ A well-designed logging system enables troubleshooting, traceability, compliance
 * Fast troubleshooting (reduce MTTR) | 快速故障排除 (降低 MTTR)
 * End-to-end traceability | 全流程追蹤
 * Audit & compliance | 稽核與合規
-* Monitoring and alerting integration | 整合監控告警
+* Monitoring and alerting integration | 整合監控警報
 * Scalability | 可擴展性
 
 ## Core Architecture Overview | 核心架構概觀
@@ -70,7 +70,7 @@ docker logs container_name
 **Structured Logging | 結構化日誌**  
 
 Logs must be structured, consistent, and traceable.  
-日誌必須具備結構化、一致性與可追蹤性，以利後續分析與維運。  
+日誌必須具備結構化、一致性與可追蹤性，以利後續分析與維護。  
 
 Please refer to the [Audit Log and System Log](./AuditLog-SystemLog.md) for details.    
 詳細內容請參考 [稽核日誌 與 系統日誌](./AuditLog-SystemLog.md)。  
@@ -439,7 +439,7 @@ Convert logs into **actionable insights**
 * Alerting & anomaly detection  
 警報與異常偵測  
 * Role-based dashboards (Ops / Dev / Manager)  
-角色為基礎的儀錶板（維運/開發/管理）  
+角色為基礎的儀錶板（運作/開發/管理）  
 
 
 ### Recommended Utilities | 推薦工具

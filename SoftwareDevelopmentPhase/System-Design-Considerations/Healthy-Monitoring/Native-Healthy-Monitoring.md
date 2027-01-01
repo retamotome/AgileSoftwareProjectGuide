@@ -317,7 +317,7 @@ Acts as the **decision-making core**, coordinating all monitoring layers.
   * Health Collector｜健康收集
   * Decision Engine｜決策引擎
   * Recovery Executor｜復原執行
-  * Alarm System｜告警系統
+  * Alarm System｜警報系統
 
 * Supports escalation and fail-safe logic  
 支援升級和故障安全邏輯

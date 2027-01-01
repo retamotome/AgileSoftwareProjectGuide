@@ -1,7 +1,7 @@
 # Technical Governance Handbook for General & Smart Manufacturing Transformation <br>通用製造業與智慧製造轉型專案技術治理手冊  
 ## Doc 07｜30-Day Unattended UAT Stability Daily Tracker (Gate 5)  <br>Doc 07｜無駐點連續 30 天驗收每日追蹤紀錄表   
 
-[![Organizational Governance × Role Positioning](../../img/TechnicalGovernance.png)](../../../README.md)  
+[![Organizational Governance × Role Positioning](../../img/TechnicalGovernance.png)](../README.md)  
 
 > **Document Purpose / 文件定位：**\
 > This handbook establishes an end-to-end technical governance and procurement risk-mitigation framework for AI, Digital Twin, and automation integration initiatives across **general and smart manufacturing environments**—spanning discrete assembly (EMS), precision machining, automotive components, and brownfield/greenfield mixed-generation shop floors. Drafted with **authoritative English engineering and contractual terminology as the primary language** alongside Taiwanese industrial Traditional Chinese, all checklists, RFP confirmation forms, exception state specifications, and SOW clauses are ready for immediate deployment in cross-border or Tier-1 SI engagements. Each document concludes with a tailored **Maturity Applicability & Calibration Matrix**.\
@@ -24,8 +24,8 @@
    * **PASS (Valid Pass Day / 有效達標日):** Zero vendor intervention, no critical crashes, and all KPIs A/B/C meet baseline; cumulative count $+1$. <br>*當日無廠商人工干預、系統無重大當機，且核心指標全數達標，累計天數 $+1$。*
    * **HOLD (External Hold Day / 外部豁免暫停日):** External plant events (power outage, scheduled ERP/MES maintenance, no production scheduled) pause the counter without resetting. <br>*因甲方停電、ERP/MES 計畫性歲修、無排產或全廠網路斷線等純外部因素導致無法驗證，當日不計入 PASS 亦不歸零，順延一個工作天。*
    * **FAIL (System Failure / 系統異常觸發重算):** Triggered by any of the following <br>*發生以下任一情況，當日判定為 FAIL*：
-     * Unauthorized vendor remote/on-site tuning or service restart (Code `S-02`). <br>*廠商人員擅自遠端登入或進場手動調參／重啟服務。*
-     * Unplanned service crash, data loss, or failure to execute seamless fallback within **30 seconds** / **$< 500\text{ ms}$** (Code `S-01`). <br>*系統服務無預警崩潰、資料遺失，或未能於規定時間內無縫降級導致影響產線。*
+     * Unauthorized vendor remote/on-site tuning or service restart (Code `S-02`). <br>*廠商人員擅自遠端登入或進場手動校正／重啟服務。*
+     * Unplanned service crash, data loss, or failure to execute seamless fallback within **30 seconds** / **$< 500\text{ ms}$** (Code `S-01`). <br>*系統服務無預警崩潰、資料遺失，或未能於規定時間內無縫備援導致影響產線。*
      * Any core KPI falls below baseline for 2 consecutive working days (Code `S-03`). <br>*連續 2 個工作天任一核心量化指標未達 Baseline 門檻。*
 3. **Reset Rule / 重算規則:**\
    Accumulating **2 FAILs** (or 1 critical production-halting failure) **resets the cumulative counter to zero**, requiring root-cause remediation before restarting the 30-day run.\
@@ -33,7 +33,7 @@
 
 ### Section 2: Daily Tracking Log (Day 1 – Day 30 Template) <br>二、每日追蹤紀錄表
 
-| Cum. Days<br>*累計天數* | Date<br>*日期* | Zero Vendor Intervention<br>*廠商零介入確認* | Uptime / Fallback Status<br>*系統可用率／降級狀態* | Metric A: False Alarm ($\le X\%$)<br>*指標 A：誤報率* | Metric B: Accuracy ($\ge Y\%$)<br>*指標 B：準確率* | Exception Notes & Codes<br>*異常事件與處置備註* | Daily Status<br>*當日判定* | Buyer Sign-off<br>*甲方確認簽章* |
+| Cum. Days<br>*累計天數* | Date<br>*日期* | Zero Vendor Intervention<br>*廠商零介入確認* | Uptime / Fallback Status<br>*系統可用率／備援狀態* | Metric A: False Alarm ($\le X\%$)<br>*指標 A：誤報率* | Metric B: Accuracy ($\ge Y\%$)<br>*指標 B：準確率* | Exception Notes & Codes<br>*異常事件與處置備註* | Daily Status<br>*當日判定* | Buyer Sign-off<br>*甲方確認簽章* |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Day 1** | `[MM/DD]` | ☐ Yes ☐ No | `[99.8%]` <br>OK | `[3.2%]` | `[96.5%]` | No anomalies <br>*無異常* | ☐ PASS<br>☐ HOLD<br>☐ FAIL |  |
 | **Day 2** | `[MM/DD]` | ☐ Yes ☐ No | `[100%]` <br>OK | `[2.8%]` | `[97.0%]` | E-01 Urgent preemption split OK <br>*緊急插單正常切分* | ☐ PASS<br>☐ HOLD<br>☐ FAIL |  |
@@ -54,11 +54,77 @@
 | **Week 5 (Day 21–25)** | `[ ]` d | `[ ]` d | `[ ]` |  | Buyer: ＿＿＿ / Vendor: ＿＿＿ |
 | **Week 6 (Day 26–30)** | `[ ]` d | `[ ]` d | `[ ]` | **Cleared for Autonomous Internal Change Test / 達標放行內部人員獨立變更實測** | Buyer: ＿＿＿ / Vendor: ＿＿＿ |
 
+#### 1. Extended Classification Matrix <br>擴充異常代號對照表
+
+| Code <br>代號 | Category <br>類別名稱 | Trigger Definition <br>現場與系統觸發定義 | UAT Verdict <br>驗收判定影響 |
+| :--- | :--- | :--- | :--- |
+| **S-01** | **Service Crash / Bypass Failure**<br>*核心服務崩潰或繞道機制備援逾時* | Unplanned daemon crash, memory leak, DB write failure, or failure to revert via bypass within **30s** ($< 500\text{ ms}$ inline), stalling production.<br>*服務無預警當機、記憶體溢位、資料庫寫入失敗，或未能於 **30 秒內**（行內處理時間 **$< 500\text{ ms}$**）透過繞道機制（Bypass）還原，導致生產環境停擺。* | **Immediate FAIL** (Counts toward 2-FAIL reset; 1-FAIL reset if line stopped $> 15\text{ mins}$).<br>*直接判 **FAIL**（計入 2 次重算；若導致停線超過 15 分鐘則單次即歸零重算）。* |
+| **S-02** | **Unauthorized Vendor Intervention**<br>*廠商未經授權遠端或現場介入* | Vendor logs in via VPN/jump-host or enters shop floor to tune weights, backfill missing records, or restart hung services without Buyer's written exemption.<br>*廠商人員未經甲方書面豁免，擅自透過 VPN 連線或進場調整權重、手動補資料或重啟當機服務。* | **Immediate FAIL** (Invalidates the day; counts toward 2-FAIL reset).<br>*直接判 **FAIL**（當日作廢並計入 2 次重算門檻）。* |
+| **S-03** | **KPI Degradation Below Baseline**<br>*核心量化指標退化低於基準線* | False-alarm rate exceeds ceiling or model accuracy/OEE gain drops below signed Baseline across normal production shifts.<br>*正常生產班次下，系統誤報率超標，或模型準確率／OEE 改善幅度低於簽約前 Baseline。* | **1st Day:** Warning Flag;<br>**2 Consecutive Days:** **FAIL**.<br>*單日未達標記警告；**連續 2 個工作天**未達標判 **FAIL**。* |
+| **S-04** | **Data Corruption / Genealogy Mismatch**<br>*帳料錯亂或生產履歷歸屬錯誤* | System misattributes unit counts, scrap, or material lot IDs across work orders/shifts due to internal logic bugs.<br>*因系統內部邏輯錯誤，導致跨工單或跨班別之產量、不良品或批號歸屬錯亂。* | **Immediate FAIL** (Requires patch & regression verification before resuming count).<br>*直接判 **FAIL**（須修復程式並通過迴歸測試後方可繼續計數）。* |
+| **E-01** | **Urgent Order Preemption**<br>*緊急插單與工單中途切換* | Mid-run suspension of active work order for a hot-lot SKU and subsequent resumption (Doc 04 Scenario 1).<br>*生產進行中因急單暫停原工單並切換料號，完成後再恢復原工單。* | **PASS** if cleanly partitioned;<br>**FAIL** if data cross-contaminates.<br>*切分正確計 **PASS**；帳料混雜判 **FAIL**。* |
+| **E-02** | **High-Mix Changeover / FAI Mode**<br>*多品種頻繁換線與首件檢驗* | Daily warm-up, mold/feeder changeover, or NPI First-Article Inspection window (Doc 04 Scenario 2).<br>*每日暖機、換模換料或新產品首件檢驗（FAI）調機緩衝期。* | **PASS** if alerts suppressed & KPIs excluded;<br>**FAIL** if false alarms trigger.<br>*正確過濾計 **PASS**；誤報扣分判 **FAIL**。* |
+| **E-03** | **Manual Parameter Override**<br>*現場工程師／老師傅手動覆寫* | Process engineer or senior operator manually adjusts machine parameters on HMI away from system setpoints (Doc 04 Scenario 3).<br>*現場人員於機台面板手動微調溫度、壓力、轉速或進給率。* | **PASS** if logged in Audit Trail without crash;<br>**FAIL** if workflow locks up.<br>*完整寫入稽核日誌計 **PASS**；流程卡死判 **FAIL**。* |
+| **E-04** | **Material Lot / Reel Substitution**<br>*原物料批號或料捲臨時替換* | Mid-order replacement of raw material lot or component reel approved by QA (Doc 04 Scenario 4).<br>*工單執行中途經品保核准更換材料批號或料捲。* | **PASS** if genealogy splits accurately;<br>**FAIL** if lot binding breaks.<br>*履歷精準切分計 **PASS**；綁定中斷判 **FAIL**。* |
+| **E-05** | **Cross-Shift & Midnight Rollover**<br>*跨班交接未結單與跨日結算* | Active work order spanning shift handovers or `00:00` midnight rollover (Doc 04 Scenario 5).<br>*未完工單跨越交接班時段或午夜 `00:00` 跨日連續生產。* | **PASS** if cumulative counts hold;<br>**FAIL** if order splits or mislogs downtime.<br>*累加無誤計 **PASS**；強制切單或誤記停機判 **FAIL**。* |
+| **E-06** | **Edge Sensor Glitch / Offline Backfill**<br>*感測器瞬斷與邊緣離線補登* | Transient sensor dropout, spike noise, or scheduled upstream MES/ERP disconnect with local buffering (Doc 04 Scenario 6).<br>*感測器瞬間閃斷、雜訊跳動或上游系統例行離線後之本地緩衝機制補傳。* | **PASS** if inference pauses & backfills cleanly;<br>**FAIL** if stale values are imputed.<br>*暫停估算並自動補齊計 **PASS**；拿舊值估算判 **FAIL**。* |
+| **X-01** | **Plant Power / Scheduled Maintenance**<br>*廠區停電或計畫性歲修停機* | Facility power outage, scheduled plant shutdown, or zero production orders scheduled by Buyer.<br>*廠區停電、全線計畫性歲修或甲方當日無排產工單。* | **HOLD** (Day paused; timeline extends by 1 working day without reset).<br>*判 **HOLD**（當日不計分亦不歸零，驗收期順延 1 天）。* |
+| **X-02** | **Upstream ERP/MES Unplanned Outage**<br>*甲方上游核心系統非計畫性當機* | Buyer's internal ERP, MES, or core network suffers an unscheduled outage unrelated to Vendor's system.<br>*甲方既有 ERP、MES 或廠區骨幹網路發生與乙方系統無關之無預警中斷。* | **HOLD** if Vendor system buffers & recovers cleanly; **FAIL** if Vendor system crashes.<br>*乙方系統正常緩衝並自動恢復判 **HOLD**；若連帶崩潰則判 **FAIL**。* |
+| **X-03** | **Customer Order Cancellation / Line Re-layout**<br>*客戶端臨時撤單或產線物理改裝* | Mid-day order cancellation by end-customer or physical tooling/hardware modification performed by Buyer.<br>*終端客戶臨時抽單取消生產，或甲方進行機台硬體改裝。* | **HOLD** (Requires joint PM note; baseline re-verified if hardware changed).<br>*判 **HOLD**（須雙方 PM 簽註；若涉及硬體改裝須重新確認基準線）。* |
+
+#### 2. Precedence Rules for Compound Exceptions <br>複合異常優先判定規則
+
+When multiple events occur on the same working day (e.g., an edge sensor glitch `E-06` triggers an unhandled service crash `S-01`), apply the following strict hierarchy:\
+*當同一工作天內同時發生多起事件（例如感測器瞬斷 `E-06` 進而引發系統崩潰 `S-01`），依下列不可逆優先順序進行最終日結判定：*
+
+1. **Priority 1 — `S-Code` Overrides All (`S-01` / `S-02` / `S-04` $\rightarrow$ `FAIL`):**\
+   Even if triggered by a shop-floor exception (`E-01`–`E-06`) or an upstream outage (`X-02`), if Vendor's system crashes, fails to execute bypass fallback, corrupts data, or involves unauthorized vendor intervention, the day is strictly ruled **FAIL**.\
+   *即使是由現場例外（`E-01`–`E-06`）或上游斷線（`X-02`）所誘發，只要乙方系統發生崩潰、無法執行備援機制（bypass fallback）、帳料錯亂或廠商擅自介入，一律優先判為 **FAIL**。*
+2. **Priority 2 — `X-Code` Pauses Valid Production (`X-01`–`X-03` $\rightarrow$ `HOLD`):**\
+   If no `S-Code` defect occurred, any external plant/system outage covering $> 50\%$ of scheduled shift hours rules the day **HOLD** (valid operating hours $< 50\%$ cannot be counted as a full `PASS` day).\
+   *在未觸發任何 `S` 類系統缺陷的前提下，若外部停機或無排產時數超過當日排定班次之 $50\%$，當日判為 **HOLD**（有效運轉不足半日不得計入 `PASS`）。*
+3. **Priority 3 — `E-Code` Handled Cleanly (`E-01`–`E-06` $\rightarrow$ `PASS`):**\
+   When shop-floor exceptions occur during normal shifts and the system handles them per Doc 04 specifications while meeting Metric A/B/C baselines, the day is ruled **PASS**.\
+   *正常生產班次中發生 `E` 類現場例外，且系統完全依 Doc 04 規格正確處理並達成指標 A/B/C 門檻時，當日計為 **PASS**。*
+
+---
+
+### Section 5: Shop-Floor Shift Handover 30-Second Quick-Log Card (For Line Leaders & QA) <br>五、產線組長與品保交接 30 秒速查填報卡
+
+> **Usage Note / 現場使用說明:**\
+> Print and laminate this single-page card at the line leader / QA workstation during the 30-day UAT period. Shift leaders only need 30 seconds during shift handover to pick the matching code and check one box.\
+> *在 30 天驗收期間，請將此速查卡護貝貼於產線組長／品保交接站。組長與品保人員每天交接時只需花 30 秒對照現象勾選代號即可，無需撰寫長篇工程報告。*
+
+#### Step 1: Pick the Code Matching Today's Shop-Floor Event <br>第一步：對照今日現場狀況勾選代號
+
+| What Happened on the Line Today? <br>今日現場發生什麼事？ | Fill This Code <br>填入代號 | Check System Reaction (Line Leader <br>QA) <br>現場確認系統反應（勾選一項） |
+| :--- | :---: | :--- |
+| **No special events; normal production all shift.**<br>*一切正常，無任何插單、換線異常或系統警報。* | **None <br>無** | ☐ System ran smoothly $\rightarrow$ **PASS**<br>*系統運作正常 $\rightarrow$ 勾 PASS* |
+| **Urgent hot-lot interrupted an active work order.**<br>*生管臨時插急單，原本工單暫停後又恢復。* | **E-01** | ☐ Order counts & yield split cleanly $\rightarrow$ **PASS**<br>訂單數量與良率區分明確 $\rightarrow$ **通過**<br>☐ Counts mixed up or false alarm $\rightarrow$ **FAIL (S-04)**<br>數量混淆或誤報 $\rightarrow$ **未通過 (S-04)** |
+| **Warm-up, mold/feeder changeover, or First-Article (FAI) run.**<br>*開機暖機、頻繁換線調機或首件檢驗（FAI）。* | **E-02** | ☐ Marked "Trial/Setup", no false alarms $\rightarrow$ **PASS**<br>標記為「測試/設定」，無誤報 $\rightarrow$ **合格**<br>☐ Kept alarming during setup $\rightarrow$ **FAIL (S-03)**<br>設定期間持續發出警報 $\rightarrow$ **不合格 (S-03)** |
+| **Process engineer / senior operator manually adjusted machine settings.**<br>*工程師或老師傅在機台面板手動微調溫度／壓力／轉速。* | **E-03** | ☐ System kept running & logged override $\rightarrow$ **PASS**<br>系統持續運作並記錄強制覆寫 $\rightarrow$ **通過**<br>☐ System locked up or flooded alarms $\rightarrow$ **FAIL (S-01)**<br>系統當機或產生大量警報 $\rightarrow$ **失敗 (S-01)** |
+| **Swapped raw material lot / component reel mid-order.**<br>*工單做到一半經品保同意換料批／換料捲。* | **E-04** | ☐ New Lot ID scanned & split cleanly $\rightarrow$ **PASS**<br>新批號 ID 掃描並順利拆分 $\rightarrow$ **通過**<br>☐ Could not bind new lot / data lost $\rightarrow$ **FAIL (S-04)**<br>無法綁定新批號 / 資料遺失 $\rightarrow$ **失敗 (S-04)** |
+| **Work order carried across shift handover or midnight (`00:00`).**<br>*工單跨早晚班交接或跨午夜 `00:00` 繼續生產。* | **E-05** | ☐ Counts accumulated & handover standby OK $\rightarrow$ **PASS**<br>累計計數完成且待交接狀態就緒 $\rightarrow$ **合格 (PASS)**<br>☐ Order split or logged as breakdown $\rightarrow$ **FAIL (S-04)**<br>訂單拆分或被記錄為拆解 $\rightarrow$ **不合格 (FAIL) (S-04)** |
+| **Sensor/barcode scanner glitched briefly or network blinked.**<br>*感測器／掃碼槍瞬間斷訊跳動，或網路閃斷後恢復。* | **E-06** | ☐ Paused prediction & auto-backfilled $\rightarrow$ **PASS**<br>暫停預測並自動回填 $\rightarrow$ **通過**<br>☐ Froze screen or output wrong numbers $\rightarrow$ **FAIL (S-01)**<br>畫面凍結或輸出錯誤數值 $\rightarrow$ **失敗 (S-01)** |
+| **System crashed, stalled the line, or vendor engineer logged in remotely.**<br>*系統當機、拖慢產線節拍，或廠商工程師偷連進來校正參數。* | **S-01 / S-02** | ☐ Immediately check **FAIL** & notify PM<br>*立即勾選 **FAIL** 並通知專案經理* |
+| **Plant power outage, scheduled PM, no orders scheduled, or ERP down.**<br>*廠區停電、全線歲修、今日無排產，或公司 ERP 自己當機。* | **X-01 / X-02** | ☐ Immediately check **HOLD** (Day paused)<br>*立即勾選 **HOLD**（當日順延不扣分）* |
+
+#### Step 2: 30-Second Shift Handover Entry Examples <br>第二步：30 秒交接填寫範例（直接照抄格式）
+
+* **Normal Day / 正常日:** `None — Normal 2-shift run; false alarms 2/120 pcs (1.6%).` $\rightarrow$ **PASS**\
+  *`無異常 — 早晚班正常生產，誤報 2/120 件（1.6%）。` $\rightarrow$ **PASS***
+* **Exception Handled / 例外正常處理:** `E-01 & E-04 — Hot-lot inserted at 14:20 + Lot B swapped; report split OK.` $\rightarrow$ **PASS**\
+  *`E-01 & E-04 — 14:20 急單插單並更換 B 批原料，系統報表切分正確。` $\rightarrow$ **PASS***
+* **External Pause / 外部暫停:** `X-01 — Line stopped 6 hrs for scheduled mold PM; system stood by cleanly.` $\rightarrow$ **HOLD**\
+  *`X-01 — 產線執行計畫性模具歲修停機 6 小時，系統待機正常。` $\rightarrow$ **HOLD***
+* **System Failure / 系統出包:** `S-01 (triggered by E-06) — Gateway hung for 4 mins after sensor glitch; manual reboot needed.` $\rightarrow$ **FAIL**\
+  *`S-01（由 E-06 誘發）— 感測器瞬斷後閘道器當機 4 分鐘未自動重連，需人工重啟。` $\rightarrow$ **FAIL***
+
 ### Doc 07 Applicability & Calibration by Manufacturing Maturity <br>Doc 07 不同製造業成熟度的適用度與微調對照
 
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Primary Validation Focus <br>30 天追蹤的核心驗證重點 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
-| **Traditional Manufacturing**<br>*傳統製造業（金屬加工、塑膠射出、紡織、食品、化工）* | **100% Direct Use**<br>*100% 原封不動適用* | Cross-shift stability (`E-05`), operator override tolerance (`E-03`), and zero remote vendor retuning (`S-02`).<br>*重點驗證跨班穩定度、人工覆寫容錯與零遠端調參。* | Use verbatim; lock vendor VPN accounts to read-only before Day 1.<br>*無需修改；Day 1 前務必將廠商 VPN 帳號改為唯讀監控權限。* |
+| **Traditional Manufacturing**<br>*傳統製造業（金屬加工、塑膠射出、紡織、食品、化工）* | **100% Direct Use**<br>*100% 原封不動適用* | Cross-shift stability (`E-05`), operator override tolerance (`E-03`), and zero remote vendor retuning (`S-02`).<br>*重點驗證跨班穩定度、人工覆寫容錯與零遠端校正。* | Use verbatim; lock vendor VPN accounts to read-only before Day 1.<br>*無需修改；Day 1 前務必將廠商 VPN 帳號改為唯讀監控權限。* |
 | **Discrete Assembly / EMS / Auto Parts**<br>*電子組裝／EMS／汽車零組件（高節拍、多品種）* | **100% Direct Use**<br>*100% 高度適用* | High-mix SKU changeover resilience (`E-02`), zero Takt-time degradation, and low false-stop rates.<br>*重點驗證多品種頻繁換線韌性、不拖慢節拍與低誤報停線率。* | Require at least **10 distinct SKU changeovers** to occur naturally during the 30-day window.<br>*規定 30 天驗證期內須自然涵蓋至少 **10 次不同料號換線**。* |
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **95% High Fit**<br>*95% 高度適用* | Thermal drift stability across 24/7 cycles, tool-wear compensation, and edge buffer integrity (`E-06`).<br>*重點驗證連續運轉溫漂穩定度、刀具磨耗適應與邊緣緩衝完整性。* | Track **Cycle-Time Variance** and **False-Alarm Rate per 1,000 Cycles** as Metric A/B.<br>*將指標 A/B 設為「單件加工節拍變異度」與「每千次循環誤報率」。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **90% High Fit**<br>*90% 高度適用* | Multi-chamber consistency, zero wafer/lot scrap (`S-01`), and automated data-log export.<br>*重點驗證多腔體一致性、零報廢紀錄與自動日誌匯出。* | Automate the daily log directly from **MES/CIM Audit Logs** rather than manual sign-off sheets.<br>*將每日追蹤表改為「直接由 MES／CIM 系統稽核日誌自動產出」，免除人工簽核。* |

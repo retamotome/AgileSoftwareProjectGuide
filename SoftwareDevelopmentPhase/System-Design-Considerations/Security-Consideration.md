@@ -186,7 +186,7 @@ API 行為需：
   進行異常監控  
 
 
-### Secure Development and Operations (Recommended) ｜ 安全開發與維運（建議）  
+### Secure Development and Operations (Recommended) ｜ 安全開發與維護（建議）  
 
 * Enforce **API schema validation** (e.g., OpenAPI) during development and in CI  
 強制 API Schema（如 OpenAPI）驗證  
