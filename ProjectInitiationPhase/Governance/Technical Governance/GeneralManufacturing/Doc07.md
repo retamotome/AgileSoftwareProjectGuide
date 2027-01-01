@@ -52,7 +52,7 @@
 | **Week 3 (Day 11–15)** | `[ ]` d | `[ ]` d | `[ ]` |  | Buyer: ＿＿＿ / Vendor: ＿＿＿ |
 | **Week 4 (Day 16–20)** | `[ ]` d | `[ ]` d | `[ ]` |  | Buyer: ＿＿＿ / Vendor: ＿＿＿ |
 | **Week 5 (Day 21–25)** | `[ ]` d | `[ ]` d | `[ ]` |  | Buyer: ＿＿＿ / Vendor: ＿＿＿ |
-| **Week 6 (Day 26–30)** | `[ ]` d | `[ ]` d | `[ ]` | **Cleared for Autonomous Internal Change Test / 達標放行內部人員獨立變更實測** | Buyer: ＿＿＿ / Vendor: ＿＿＿ |
+| **Week 6 (Day 26–30)** | `[ ]` d | `[ ]` d | `[ ]` | **Cleared for Autonomous Internal Change Test <br>達標放行內部人員獨立變更實測** | Buyer: ＿＿＿ / Vendor: ＿＿＿ |
 
 #### 1. Extended Classification Matrix <br>擴充異常代號對照表
 
@@ -112,13 +112,13 @@ When multiple events occur on the same working day (e.g., an edge sensor glitch 
 #### Step 2: 30-Second Shift Handover Entry Examples <br>第二步：30 秒交接填寫範例（直接照抄格式）
 
 * **Normal Day / 正常日:** `None — Normal 2-shift run; false alarms 2/120 pcs (1.6%).` $\rightarrow$ **PASS**\
-  *`無異常 — 早晚班正常生產，誤報 2/120 件（1.6%）。` $\rightarrow$ **PASS***
+  *`無異常 — 早晚班正常生產，誤報 2/120 件（1.6%）。`* $\rightarrow$ ***PASS***
 * **Exception Handled / 例外正常處理:** `E-01 & E-04 — Hot-lot inserted at 14:20 + Lot B swapped; report split OK.` $\rightarrow$ **PASS**\
-  *`E-01 & E-04 — 14:20 急單插單並更換 B 批原料，系統報表切分正確。` $\rightarrow$ **PASS***
+  *`E-01 & E-04 — 14:20 急單插單並更換 B 批原料，系統報表切分正確。`* $\rightarrow$ ***PASS***
 * **External Pause / 外部暫停:** `X-01 — Line stopped 6 hrs for scheduled mold PM; system stood by cleanly.` $\rightarrow$ **HOLD**\
-  *`X-01 — 產線執行計畫性模具歲修停機 6 小時，系統待機正常。` $\rightarrow$ **HOLD***
+  *`X-01 — 產線執行計畫性模具歲修停機 6 小時，系統待機正常。`* $\rightarrow$ ***HOLD***
 * **System Failure / 系統出包:** `S-01 (triggered by E-06) — Gateway hung for 4 mins after sensor glitch; manual reboot needed.` $\rightarrow$ **FAIL**\
-  *`S-01（由 E-06 誘發）— 感測器瞬斷後閘道器當機 4 分鐘未自動重連，需人工重啟。` $\rightarrow$ **FAIL***
+  *`S-01（由 E-06 誘發）— 感測器瞬斷後閘道器當機 4 分鐘未自動重連，需人工重啟。`* $\rightarrow$ ***FAIL***
 
 ### Doc 07 Applicability & Calibration by Manufacturing Maturity <br>Doc 07 不同製造業成熟度的適用度與微調對照
 
