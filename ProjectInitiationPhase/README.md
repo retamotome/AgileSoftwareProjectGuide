@@ -42,7 +42,7 @@ The initiation phase establishes the foundation for a successful Agile software 
 
 | Handbook 手冊 | Description 說明 | 
 |:-----|:-------|
-| <a href="./Governance/Technical%20Governance/README.md" target="_blank"><image src="./Governance/img/TechnicalGovernance.png" width="200"></a> | [Technical Governance & Vendor Risk Mitigation Handbooks <br>技術治理與廠商風險控管手冊](./Governance/Technical%20Governance/README.md) <br>☑️ English ☑️ Chinese  |
+| <a href="./Governance/TechnicalGovernance/README.md" target="_blank"><image src="./Governance/img/TechnicalGovernance.png" width="200"></a> | [Technical Governance & Vendor Risk Mitigation Handbooks <br>技術治理與廠商風險控管手冊](./Governance/TechnicalGovernance/README.md) <br>☑️ English ☑️ Chinese  |
 
 ## Environment Setup｜環境建置
 
