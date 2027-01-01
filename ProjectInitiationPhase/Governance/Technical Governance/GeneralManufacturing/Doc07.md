@@ -21,7 +21,7 @@
    During UAT, Vendor engineers shall not be stationed on-site nor connect remotely to modify code, manually restart services, or tune model parameters. Any unauthorized intervention invalidates the day and triggers reset rules.\
    *驗收期間內，乙方工程師不得進駐現場，亦不得透過遠端連線修改程式碼、手動重啟服務或人工調整模型參數；若乙方因任何原因執行上述干預，該日視為無效日，且依情節觸發重算。*
 2. **Daily Status Classifications / 三種單日判定狀態:**
-   * **PASS (Valid Pass Day / 有效達標日):** Zero vendor intervention, no critical crashes, and all KPIs A/B/C meet baseline; cumulative count $+1$. <br>*當日無廠商人工干預、系統無重大當機，且核心指標全數達標，累計天數 $+1$。*
+   * **PASS (Valid Pass Day / 有效達標日):** Zero vendor intervention, no critical crashes, and all KPIs A/B/C meet baseline; cumulative count $+1$. <br>*當日無廠商人工干預、系統無重大當機，且核心指標全數達標，累計天數* $+1$ *。*
    * **HOLD (External Hold Day / 外部豁免暫停日):** External plant events (power outage, scheduled ERP/MES maintenance, no production scheduled) pause the counter without resetting. <br>*因甲方停電、ERP/MES 計畫性歲修、無排產或全廠網路斷線等純外部因素導致無法驗證，當日不計入 PASS 亦不歸零，順延一個工作天。*
    * **FAIL (System Failure / 系統異常觸發重算):** Triggered by any of the following <br>*發生以下任一情況，當日判定為 FAIL*：
      * Unauthorized vendor remote/on-site tuning or service restart (Code `S-02`). <br>*廠商人員擅自遠端登入或進場手動校正／重啟服務。*
@@ -58,7 +58,7 @@
 
 | Code <br>代號 | Category <br>類別名稱 | Trigger Definition <br>現場與系統觸發定義 | UAT Verdict <br>驗收判定影響 |
 | :--- | :--- | :--- | :--- |
-| **S-01** | **Service Crash / Bypass Failure**<br>*核心服務崩潰或繞道機制備援逾時* | Unplanned daemon crash, memory leak, DB write failure, or failure to revert via bypass within **30s** ($< 500\text{ ms}$ inline), stalling production.<br>*服務無預警當機、記憶體溢位、資料庫寫入失敗，或未能於 **30 秒內**（行內處理時間 **$< 500\text{ ms}$**）透過繞道機制（Bypass）還原，導致生產環境停擺。* | **Immediate FAIL** (Counts toward 2-FAIL reset; 1-FAIL reset if line stopped $> 15\text{ mins}$).<br>*直接判 **FAIL**（計入 2 次重算；若導致停線超過 15 分鐘則單次即歸零重算）。* |
+| **S-01** | **Service Crash / Bypass Failure**<br>*核心服務崩潰或繞道機制備援逾時* | Unplanned daemon crash, memory leak, DB write failure, or failure to revert via bypass within **30s** ($< 500\text{ ms}$ inline), stalling production.<br>*服務無預警當機、記憶體溢位、資料庫寫入失敗，或未能於 **30 秒內**（行內處理時間 * $< 500\text{ ms}$ *）透過繞道機制（Bypass）還原，導致生產環境停擺。* | **Immediate FAIL** (Counts toward 2-FAIL reset; 1-FAIL reset if line stopped $> 15\text{ mins}$).<br>*直接判 **FAIL**（計入 2 次重算；若導致停線超過 15 分鐘則單次即歸零重算）。* |
 | **S-02** | **Unauthorized Vendor Intervention**<br>*廠商未經授權遠端或現場介入* | Vendor logs in via VPN/jump-host or enters shop floor to tune weights, backfill missing records, or restart hung services without Buyer's written exemption.<br>*廠商人員未經甲方書面豁免，擅自透過 VPN 連線或進場調整權重、手動補資料或重啟當機服務。* | **Immediate FAIL** (Invalidates the day; counts toward 2-FAIL reset).<br>*直接判 **FAIL**（當日作廢並計入 2 次重算門檻）。* |
 | **S-03** | **KPI Degradation Below Baseline**<br>*核心量化指標退化低於基準線* | False-alarm rate exceeds ceiling or model accuracy/OEE gain drops below signed Baseline across normal production shifts.<br>*正常生產班次下，系統誤報率超標，或模型準確率／OEE 改善幅度低於簽約前 Baseline。* | **1st Day:** Warning Flag;<br>**2 Consecutive Days:** **FAIL**.<br>*單日未達標記警告；**連續 2 個工作天**未達標判 **FAIL**。* |
 | **S-04** | **Data Corruption / Genealogy Mismatch**<br>*帳料錯亂或生產履歷歸屬錯誤* | System misattributes unit counts, scrap, or material lot IDs across work orders/shifts due to internal logic bugs.<br>*因系統內部邏輯錯誤，導致跨工單或跨班別之產量、不良品或批號歸屬錯亂。* | **Immediate FAIL** (Requires patch & regression verification before resuming count).<br>*直接判 **FAIL**（須修復程式並通過迴歸測試後方可繼續計數）。* |
@@ -82,7 +82,7 @@ When multiple events occur on the same working day (e.g., an edge sensor glitch 
    *即使是由現場例外（`E-01`–`E-06`）或上游斷線（`X-02`）所誘發，只要乙方系統發生崩潰、無法執行備援機制（bypass fallback）、帳料錯亂或廠商擅自介入，一律優先判為 **FAIL**。*
 2. **Priority 2 — `X-Code` Pauses Valid Production (`X-01`–`X-03` $\rightarrow$ `HOLD`):**\
    If no `S-Code` defect occurred, any external plant/system outage covering $> 50\%$ of scheduled shift hours rules the day **HOLD** (valid operating hours $< 50\%$ cannot be counted as a full `PASS` day).\
-   *在未觸發任何 `S` 類系統缺陷的前提下，若外部停機或無排產時數超過當日排定班次之 $50\%$，當日判為 **HOLD**（有效運轉不足半日不得計入 `PASS`）。*
+   *在未觸發任何 `S` 類系統缺陷的前提下，若外部停機或無排產時數超過當日排定班次之* $50\%$ *，當日判為 **HOLD**（有效運轉不足半日不得計入 `PASS`）。*
 3. **Priority 3 — `E-Code` Handled Cleanly (`E-01`–`E-06` $\rightarrow$ `PASS`):**\
    When shop-floor exceptions occur during normal shifts and the system handles them per Doc 04 specifications while meeting Metric A/B/C baselines, the day is ruled **PASS**.\
    *正常生產班次中發生 `E` 類現場例外，且系統完全依 Doc 04 規格正確處理並達成指標 A/B/C 門檻時，當日計為 **PASS**。*

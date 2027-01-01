@@ -23,11 +23,11 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 * **Required System Behavior / 系統必須執行的行為:**
   * Support Work Order `Suspend` and `Resume` states, cleanly partitioning sensor telemetry, cycle counts, and yield metrics between orders without cross-contamination. <br>*支援工單「暫停（Suspend）」與「恢復（Resume）」狀態切換，自動切分兩張工單的感測器數據與良率統計，嚴禁數據混雜。*
   * Automatically trigger a configurable `Changeover Window` during setup to suppress nuisance anomaly alerts. <br>*換線期間自動啟動「換線緩衝期（Changeover Window）」，暫停異常預警推播，避免誤報。*
-* **Acceptance Test / 驗收測試條件:** Simulate interrupting Order A at $50\%$ completion with Order B, then resuming Order A; verify independent data boundaries, unit counts, and OEE calculations. <br>*模擬執行工單 A 達 $50\%$ 時強制插單 B，完成後切回 A，確認數據邊界、產量與 OEE 計算完全獨立無誤。*
+* **Acceptance Test / 驗收測試條件:** Simulate interrupting Order A at $50\%$ completion with Order B, then resuming Order A; verify independent data boundaries, unit counts, and OEE calculations. <br>*模擬執行工單 A 達* $50\%$ *時強制插單 B，完成後切回 A，確認數據邊界、產量與 OEE 計算完全獨立無誤。*
 
 ### 2. High-Mix Frequent Changeovers, Trial Runs & First-Article Inspection (FAI) <br>多品種頻繁換線、試模與首件檢驗過濾
 
-* **Trigger Scenario / 現場觸發情境:** During daily warm-up, tooling/fixture changeovers, or NPI/first-article runs (FAI), the first $N$ units or $M$ minutes represent thermal/mechanical stabilization and setup tuning, where parameter drift and setup scrap are expected rather than process failures. <br>*每日開機暖機、換模換線或新產品導入／首件檢驗（NPI／FAI）時，前 $N$ 件產出或前 $M$ 分鐘屬於機台熱穩定與調機階段，其數據波動與調機損耗屬預期內消耗。*
+* **Trigger Scenario / 現場觸發情境:** During daily warm-up, tooling/fixture changeovers, or NPI/first-article runs (FAI), the first $N$ units or $M$ minutes represent thermal/mechanical stabilization and setup tuning, where parameter drift and setup scrap are expected rather than process failures. <br>*每日開機暖機、換模換線或新產品導入／首件檢驗（NPI／FAI）時，前* $N$ *件產出或前* $M$ *分鐘屬於機台熱穩定與調機階段，其數據波動與調機損耗屬預期內消耗。*
 * **Required System Behavior / 系統必須執行的行為:**
   * Provide a configurable `Setup / Trial / FAI Mode` toggle or automated rule (triggered by MES changeover status, duration, or first-piece count) accessible to line leaders/engineers. <br>*提供可由現場組長、工程師設定或與 MES 換線狀態聯動的「試產／首件模式」規則。*
   * Continue logging high-frequency telemetry for engineering analysis while **excluding units from official yield/OEE KPI penalties and suppressing line-stoppage alarms**. <br>*此模式下照常收集高頻數據供製程工程分析，但**不計入正式良率／OEE 扣分，亦不觸發產線異常停機警報**。*
@@ -39,7 +39,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 * **Required System Behavior / 系統必須執行的行為:**
   * System shall not lock up workflows or flood operators with nuisance alarms when actual parameters deviate from preset recommendations. <br>*系統不得因實際參數偏離預設建議值而鎖定工作流程或持續發出干擾性警報。*
   * Automatically flag the interval as `Manual Override`, log **timestamp, recommended value, overridden value, and operator/engineer ID (Audit Log)**, and tag the data slice as non-standard to prevent AI model training contamination. <br>*自動偵測並標記為「人工介入模式」，完整記錄**變更時間、原建議值、修改後數值及人員工號（Audit Log）**，並標註該段數據為非標準樣本，避免污染模型訓練集。*
-* **Acceptance Test / 驗收測試條件:** Manually adjust machine parameters beyond $\pm 10\%$ of preset thresholds; verify uninterrupted operation and complete before/after audit log entries. <br>*手動調整機台參數超過預設閾值 $\pm 10\%$，確認系統正常運作未當機，且稽核日誌完整記錄前後數值對照。*
+* **Acceptance Test / 驗收測試條件:** Manually adjust machine parameters beyond $\pm 10\%$ of preset thresholds; verify uninterrupted operation and complete before/after audit log entries. <br>*手動調整機台參數超過預設閾值* $\pm 10\%$ *，確認系統正常運作未當機，且稽核日誌完整記錄前後數值對照。*
 
 ### 4. Mid-Run Material Lot Substitution & Split-Lot Genealogy <br>原物料批號臨時替換與混批追溯
 
