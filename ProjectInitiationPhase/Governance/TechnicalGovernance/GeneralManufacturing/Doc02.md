@@ -43,9 +43,23 @@ The proposed solution is technically viable; however, to prevent *"PoC demo succ
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Executive Framing Focus <br>高層溝通切入重點 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
 | **Traditional Manufacturing**<br>*傳統製造業（金屬加工、塑膠射出、紡織、食品、化工）* | **100% Direct Use**<br>*100% 原封不動適用* | Emphasize **"Zero Unplanned Line Stoppage"** and **"Capping Hidden IT/Customization Budgets"**.<br>*強調「不拖垮既有主力賺錢產線」與「綁定後續追加預算」。* | Use verbatim; Option B (Shadow Pilot) is highly effective when legacy data quality is uncertain.<br>*無需修改；當舊廠資料品質不確定時，強烈建議主推選項 B（離線影子試驗）。* |
-| **Discrete Assembly / EMS / Auto Parts**<br>*電子組裝／EMS／汽車零組件（高節拍時間、多品種）* | **95% High Fit**<br>*95% 高度適用* | Emphasize **"Zero Takt-Time Bottlenecks"** and **"Zero Penalty on NPI/Changeover Speed"**.<br>*強調「不拖慢生產節拍（Takt time）」與「不影響頻繁換線／NPI 導入效率」。* | Frame ROI around **UPH (Units Per Hour) protection** and **false-stop reduction**.<br>*將投資效益指標改寫為「保護每小時產出（UPH）」與「降低誤判停線率」。* |
+| **Discrete Assembly / EMS / Auto Parts**<br>*電子組裝／EMS／汽車零組件（高節拍時間、多樣化）* | **95% High Fit**<br>*95% 高度適用* | Emphasize **"Zero Takt-Time Bottlenecks"** and **"Zero Penalty on NPI/Changeover Speed"**.<br>*強調「不拖慢生產節拍時間（Takt time）」與「不影響頻繁換線／NPI 導入效率」。* | Frame ROI around **UPH (Units Per Hour) protection** and **false-stop reduction**.<br>*將投資效益指標改寫為「保護每小時產出（UPH）」與「降低誤判停線率」。* |
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Emphasize **"Multi-Brand Controller Compatibility"** and **"Internal Rollout Scalability"**.<br>*強調「跨品牌控制器相容性」與「內部團隊自行複製擴展到其他機台的能力」。* | Highlight **CapEx replication cost** (avoiding per-machine vendor license/integration fees).<br>*在長期維護風險欄強調「避免每增加一台機台就被收一次二次開發費」。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **75% Selective Use**<br>*75% 選擇性適用* | Emphasize **"Wafer/Lot Scrap Liability"** and **"CIM Architecture Compliance"**.<br>*強調「整批報廢（Scrap）賠償風險」與「符合內部 CIM 架構規範」。* | Replace "Hidden Integration Costs" with **"Security & Fab Protocol Compliance Risk"**.<br>*將「隱形成本風險」替換為「資安隔離與廠務協定合規風險」。* |
+
+### Doc 02 Technical Abbreviations & Glossary <br>Doc 02 技術用語縮寫說明對照表
+
+| Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
+| :--- | :--- | :--- | :--- |
+| **RFP** | Request for Proposal | 需求建議書（正式招標規格書） | Formal procurement document soliciting technical architectures, timelines, and commercial bids from vendors.<br>*正式發包階段發給投標廠商的技術需求與商業報價需求文件。* |
+| **SOW** | Statement of Work | 工作說明書（合約執行附件） | Binding contractual exhibit defining exact deliverables, acceptance criteria, schedules, and responsibilities.<br>*具法律拘束力的合約核心附件，明訂交付範圍、驗收標準與雙方權責。* |
+| **OEE** | Overall Equipment Effectiveness | 設備綜合效率 | Gold-standard manufacturing KPI multiplying Availability $\times$ Performance $\times$ Quality.<br>*衡量產線稼動率、性能效率與良率乘積的製造業核心綜合績效指標。* |
+| **ROI** | Return on Investment | 投資報酬率 | Financial ratio evaluating measurable production gains against total project CapEx and OpEx.<br>*衡量專案軟硬體及整合總投入與實際良率／產能改善效益之財務回收比。* |
+| **CapEx / OpEx** | Capital Expenditure / Operational Expenditure | 資本支出（一次性建置費）／營運支出（年度維護費） | Upfront hardware/software purchase costs vs. recurring annual maintenance, cloud, or consulting fees.<br>*前期一次性軟硬體建置採購預算，相對於上線後每年的維護、授權或顧問費用。* |
+| **NPI** | New Product Introduction | 新產品導入 | Engineering workflow transferring new product designs into mass production (highly sensitive to changeover speed).<br>*將研發新機種導入量產線的工程階段，極度仰賴快速換線與首件驗證效率。* |
+| **UPH** | Units Per Hour | 每小時產出量 | Throughput metric measuring total good units produced per hour on an assembly or machining line.<br>*衡量組裝線或加工線每小時實際產出合格品數量的核心產能指標。* |
+| **EMS** | Electronics Manufacturing Services | 電子專業製造服務（電子代工廠） | High-speed, high-mix contract electronics manufacturing environment (e.g., SMT, ICT, FCT lines).<br>*高節拍時間、多樣化頻繁換線的電子組裝代工製造環境。* |
+| **G/Y/R** | Green / Yellow / Red | 綠燈／黃燈／紅燈（風險燈號等級） | Executive traffic-light status indicator signaling low, moderate/mitigable, or critical structural risk.<br>*供管理層快速判讀風險等級（低風險／有條件可控／結構性高風險）的燈號標示。* |
 
 
 ---

@@ -1,5 +1,5 @@
 # Technical Governance Handbook for General & Smart Manufacturing Transformation <br>通用製造業與智慧製造轉型專案技術治理手冊  
-## Doc 04｜High-Mix & Shop-Floor Exception Scenarios (Gate 2–3 Exhibit) <br>Doc 04｜多品種與產線高頻例外情境清單   
+## Doc 04｜High-Mix & Shop-Floor Exception Scenarios (Gate 2–3 Exhibit) <br>Doc 04｜多樣化與產線高頻例外情境清單   
 
 [![Organizational Governance × Role Positioning](../../img/TechnicalGovernance.png)](../README.md)  
 
@@ -25,7 +25,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
   * Automatically trigger a configurable `Changeover Window` during setup to suppress nuisance anomaly alerts. <br>*換線期間自動啟動「換線緩衝期（Changeover Window）」，暫停異常預警推播，避免誤報。*
 * **Acceptance Test / 驗收測試條件:** Simulate interrupting Order A at $50\%$ completion with Order B, then resuming Order A; verify independent data boundaries, unit counts, and OEE calculations. <br>*模擬執行工單 A 達* $50\%$ *時強制插單 B，完成後切回 A，確認數據邊界、產量與 OEE 計算完全獨立無誤。*
 
-### 2. High-Mix Frequent Changeovers, Trial Runs & First-Article Inspection (FAI) <br>多品種頻繁換線、試模與首件檢驗過濾
+### 2. High-Mix Frequent Changeovers, Trial Runs & First-Article Inspection (FAI) <br>多樣化頻繁換線、試模與首件檢驗過濾
 
 * **Trigger Scenario / 現場觸發情境:** During daily warm-up, tooling/fixture changeovers, or NPI/first-article runs (FAI), the first $N$ units or $M$ minutes represent thermal/mechanical stabilization and setup tuning, where parameter drift and setup scrap are expected rather than process failures. <br>*每日開機暖機、換模換線或新產品導入／首件檢驗（NPI／FAI）時，前* $N$ *件產出或前* $M$ *分鐘屬於機台熱穩定與調機階段，其數據波動與調機損耗屬預期內消耗。*
 * **Required System Behavior / 系統必須執行的行為:**
@@ -39,7 +39,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 * **Required System Behavior / 系統必須執行的行為:**
   * System shall not lock up workflows or flood operators with nuisance alarms when actual parameters deviate from preset recommendations. <br>*系統不得因實際參數偏離預設建議值而鎖定工作流程或持續發出干擾性警報。*
   * Automatically flag the interval as `Manual Override`, log **timestamp, recommended value, overridden value, and operator/engineer ID (Audit Log)**, and tag the data slice as non-standard to prevent AI model training contamination. <br>*自動偵測並標記為「人工介入模式」，完整記錄**變更時間、原建議值、修改後數值及人員工號（Audit Log）**，並標註該段數據為非標準樣本，避免污染模型訓練集。*
-* **Acceptance Test / 驗收測試條件:** Manually adjust machine parameters beyond $\pm 10\%$ of preset thresholds; verify uninterrupted operation and complete before/after audit log entries. <br>*手動調整機台參數超過預設閾值* $\pm 10\%$ *，確認系統正常運作未當機，且稽核日誌完整記錄前後數值對照。*
+* **Acceptance Test / 驗收測試條件:** Manually adjust machine parameters beyond $\pm 10\%$ of preset thresholds; verify uninterrupted operation and complete before/after audit log entries. <br>*手動調整機台參數超過預設門檻值* $\pm 10\%$ *，確認系統正常運作未當機，且稽核日誌完整記錄前後數值對照。*
 
 ### 4. Mid-Run Material Lot Substitution & Split-Lot Genealogy <br>原物料批號臨時替換與混批追溯
 
@@ -59,7 +59,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 
 ### 6. Edge Sensor Glitch, Protocol Timeout & Offline Backfill <br>感測器瞬斷、通訊逾時與邊緣離線補登
 
-* **Trigger Scenario / 現場觸發情境:** Transient OT network drops, loose sensor connectors causing single-point spikes, high-frequency sampling jitter, or scheduled 30-minute upstream ERP/MES maintenance windows. <br>*廠區 OT 網路瞬間閃斷、感測器接頭鬆動導致單筆雜訊跳動，或上游 ERP/MES 例行歲修離線 30 分鐘後重新連線。*
+* **Trigger Scenario / 現場觸發情境:** Transient OT network drops, loose sensor connectors causing single-point spikes, high-frequency sampling jitter, or scheduled 30-minute upstream ERP/MES maintenance windows. <br>*廠區 OT 網路瞬間閃斷、感測器接頭鬆動導致單筆雜訊跳動，或上游 ERP/MES 例行預防性維護離線 30 分鐘後重新連線。*
 * **Required System Behavior / 系統必須執行的行為:**
   * Include signal filtering and local edge buffering: auto-reconnect on dropouts $< [X]$ seconds; for dropouts $> [X]$ seconds, raise a `Sensor / PLC Offline` alert and halt AI inference for that machine (strictly prohibiting forward-filling stale values). <br>*內建訊號濾波與邊緣本地緩衝（Local Buffer）：斷訊低於 `[X]` 秒自動重連；超過 `[X]` 秒發出「感測器／PLC 離線」警報並暫停該機台 AI 推論（嚴禁用前一筆舊數據無限複製估算）。*
   * Automatically flush buffered edge telemetry and reconcile timestamps once upstream ERP/MES connectivity is restored. <br>*外部系統恢復連線後，自動依時間戳記完成歷史佇列補傳與資料對齊。*
@@ -70,9 +70,23 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Most Critical Scenarios <br>最常觸發的關鍵例外情境 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
 | **Traditional Manufacturing**<br>*傳統製造業（金屬加工、塑膠射出、紡織、食品、化工）* | **100% Direct Use**<br>*100% 原封不動適用* | Scenarios 1, 3, 5 (Urgent order preemption, senior operator manual tuning, cross-shift rollover).<br>*最常觸發緊急插單、老師傅手動微調與跨班未結單交接。* | Use verbatim; keep manual parameter override logging (`Scenario 3`) mandatory.<br>*無需修改；務必保留第 3 項「老師傅手動覆寫紀錄」。* |
-| **Discrete Assembly / EMS / Auto Parts**<br>*電子組裝／EMS／汽車零組件（高節拍時間、多品種）* | **100% Direct Use**<br>*100% 高度適用* | Scenarios 2, 4, 6 (Frequent SKU/feeder changeovers & FAI, component reel swaps, high-speed sensor/scanner glitches).<br>*最常觸發頻繁換線與首件檢驗、料捲／批號替換、高速掃碼／感測器瞬斷。* | Link `Scenario 2` directly to **MES/SMT automatic recipe-download signals** rather than manual toggles.<br>*將第 2 項試產／換線模式改為「自動連動 MES／SMT 換線訊號」，減少人工切換。* |
+| **Discrete Assembly / EMS / Auto Parts**<br>*電子組裝／EMS／汽車零組件（高節拍時間、多樣化）* | **100% Direct Use**<br>*100% 高度適用* | Scenarios 2, 4, 6 (Frequent SKU/feeder changeovers & FAI, component reel swaps, high-speed sensor/scanner glitches).<br>*最常觸發頻繁換線與首件檢驗、料捲／批號替換、高速掃碼／感測器瞬斷。* | Link `Scenario 2` directly to **MES/SMT automatic recipe-download signals** rather than manual toggles.<br>*將第 2 項試產／換線模式改為「自動連動 MES／SMT 換線訊號」，減少人工切換。* |
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Scenarios 2, 3, 6 (Tooling/fixture warm-up, CNC feed-rate overrides, high-frequency spindle vibration glitches).<br>*最常觸發換刀／暖機試切、CNC 進給率手動覆寫、主軸高頻振動採樣瞬斷。* | Add **Tool-Change / Spindle Warm-up Cycle Thresholds** to `Scenario 2` and **$\ge 1\text{ kHz}$ buffer alignment** to `Scenario 6`.<br>*在第 2 項明確定義換刀暖機轉數／時間，第 6 項加入高頻採樣緩衝對齊。* |
-| **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **75% Selective Use**<br>*75% 選擇性適用* | Scenarios 1, 4, 6 (Hot-lot prioritization, wafer/substrate lot splitting, SECS/GEM communication timeouts).<br>*最常觸發急件（Hot Lot）插單、晶圓／載板分批追溯、SECS/GEM 通訊逾時重連。* | Replace `Scenario 3` (Operator Manual Tuning) with **Chamber Preventive Maintenance (PM) & Golden-Tool Calibration Mode**.<br>*將第 3 項（人工微調）替換為「機台歲修（PM）與黃金機台校準模式」。* |
+| **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **75% Selective Use**<br>*75% 選擇性適用* | Scenarios 1, 4, 6 (Hot-lot prioritization, wafer/substrate lot splitting, SECS/GEM communication timeouts).<br>*最常觸發急件（Hot Lot）插單、晶圓／載板分批追溯、SECS/GEM 通訊逾時重連。* | Replace `Scenario 3` (Operator Manual Tuning) with **Chamber Preventive Maintenance (PM) & Golden-Tool Calibration Mode**.<br>*將第 3 項（人工微調）替換為「機台預防性維護（PM）與黃金機台校準模式」。* |
+
+### Doc 04 Technical Abbreviations & Glossary <br>Doc 04 技術用語縮寫說明對照表
+
+| Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
+| :--- | :--- | :--- | :--- |
+| **WIP** | Work in Process / Work in Progress | 在製品（半成品） | Partially finished goods staged between stations when an active work order is suspended or awaiting processing.<br>*工單暫停或流轉於各製程工作站之間的半成品。* |
+| **FAI** | First-Article Inspection | 首件檢驗（首件確認） | Mandatory quality verification of the initial pieces produced after mold/fixture changeover or new setup.<br>*換模、換線或新機種開線後，針對最初幾件產出執行之全尺寸／功能品質確認。* |
+| **HMI** | Human-Machine Interface | 人機介面（機台操作面板） | Local touchscreen or control panel where operators/engineers monitor status and manually tune parameters.<br>*現場作業員或工程師用來監看狀態與手動調整參數的機台操作螢幕面板。* |
+| **RPM** | Revolutions Per Minute | 每分鐘轉速 | Rotational speed metric of spindles, motors, or screws commonly tuned on CNC and molding machines.<br>*工具機主軸、馬達或射出機螺桿每分鐘旋轉圈數。* |
+| **QA** | Quality Assurance | 品質保證（品保部門） | Engineering function responsible for material lot substitution approvals, FAI sign-off, and traceability audits.<br>*負責核准替代料批號更換、首件檢驗放行與生產履歷稽核之品保單位。* |
+| **Lot / Reel ID** | Material Lot / Component Reel Identifier | 原物料批號／電子元件料捲條碼 | Unique tracking code identifying a specific batch of raw material or SMT component reel for genealogy.<br>*用於生產履歷追溯的特定原料批次編號或表面黏著元件料捲條碼。* |
+| **PM** | Preventive Maintenance | 預防性保養（機台預防性維護） | Scheduled machine or chamber maintenance window excluded from unplanned downtime penalties.<br>*計畫性執行之設備或腔體保養維護時段，不計入非計畫性停機扣分。* |
+
+
 
 ---
 
@@ -80,7 +94,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 
 ![BY NC SA](../../../../img/Cc-by-nc-sa.png)     
 High-Mix & Shop-Floor Exception Scenarios (Gate 2–3 Exhibit) © 2026 by Jen Yuan Pan is licensed under the  `Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International`.  
-多品種與產線高頻例外情境清單 © 2026 作者 潘貞元（Reta Pan），採用 `Creative Commons 姓名標示－非商業性－相同方式分享 4.0 國際版` 授權。  
+多樣化與產線高頻例外情境清單 © 2026 作者 潘貞元（Reta Pan），採用 `Creative Commons 姓名標示－非商業性－相同方式分享 4.0 國際版` 授權。  
 
 For the complete license terms, rights and obligations, restrictions on use, and other applicable conditions, please refer to the [Full License Terms](https://github.com/retamotome/AgileSoftwareProjectGuide/blob/main/LICENSE.md). By using this work, you acknowledge that you have read, understood, and agree to comply with such terms.  
 詳細授權內容、權利義務、使用限制及其他相關條件，請參閱《[完整授權條款](https://github.com/retamotome/AgileSoftwareProjectGuide/blob/main/LICENSE.md)》。您使用本作品，即表示已充分閱讀、確已知悉並同意遵守該等條款與規定，並承認其具有法律約束力。     
