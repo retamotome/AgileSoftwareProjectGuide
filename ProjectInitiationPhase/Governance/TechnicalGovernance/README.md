@@ -37,11 +37,11 @@ This governance suite is a practical, end-to-end operational toolkit designed to
 ### Standard Operating Procedure (SOP) Deployment Flow <br>標準作業程序（SOP）部署流程
 
 1. **Evaluation Phase (Gate 0 $\rightarrow$ Gate 1) / 評估期（防誤判）：** Screen vendor proposals using **Doc 01** to identify architectural red flags $\rightarrow$ Align with executive leadership using **Doc 02** to mandate risk-control conditions prior to commercial bidding.\
-   *先用 **Doc 01** 拆穿簡報話術並抓出結構性紅燈 $\rightarrow$ 用 **Doc 02** 向管理層對齊風險並取得「有條件推進」授權。*
+   *先用 **Doc 01** 拆穿簡報話術並抓出結構性紅燈* $\rightarrow$ *用 **Doc 02** 向管理層對齊風險並取得「有條件推進」授權。*
 2. **Procurement Phase (Gate 2 $\rightarrow$ Gate 3) / 採購期（防加價）：** Issue **Doc 03 + Doc 04** as mandatory RFP exhibits $\rightarrow$ Counter vendor pushbacks during live negotiations using **Doc 06** $\rightarrow$ Lock binding legal obligations and holdback milestones with **Doc 05**.\
-   *將 **Doc 03 ＋ Doc 04** 列為強制性的需求建議書（RFP）附件 $\rightarrow$ 在實際談判過程中，運用 **Doc 06** 來應對廠商提出的異議或阻力 $\rightarrow$ 透過 **Doc 05** 確立法律條款及保留款的支付里程碑。*
+   *將 **Doc 03 ＋ Doc 04** 列為強制性的需求建議書（RFP）附件* $\rightarrow$ *在實際談判過程中，運用 **Doc 06** 來應對廠商提出的異議或阻力* $\rightarrow$ *透過 **Doc 05** 確立法律條款及保留款的支付里程碑。*
 3. **Acceptance Phase (Gate 5) / 驗收期（防爛尾）：** Upon vendor handover and site withdrawal, execute **Doc 07** across 30 unattended working days $\rightarrow$ Conduct the **Doc 05 Clause 6** autonomous internal configuration test $\rightarrow$ Release final holdback payment.\
-   *廠商宣告調校完成並撤場後，啟用 **Doc 07** 連續追蹤 30 個有效工作天 $\rightarrow$ 達標後執行 **Doc 05 第 6 條**（內部工程師依手冊獨立完成一次變更實測）$\rightarrow$ 正式放行尾款結案。*
+   *廠商宣告調校完成並撤場後，啟用 **Doc 07** 連續追蹤 30 個有效工作天* $\rightarrow$ *達標後執行 **Doc 05 第 6 條**（內部工程師依手冊獨立完成一次變更實測）* $\rightarrow$ *正式放行尾款結案。*
 
 ---
 
