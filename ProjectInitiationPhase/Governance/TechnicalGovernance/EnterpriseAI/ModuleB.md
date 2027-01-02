@@ -56,7 +56,7 @@
 > *"Successful completion of this PoC creates no legal or commercial obligation for Buyer to award the production deployment contract to Vendor. Should Buyer elect to proceed to production, Vendor must re-quote and contract under the full technical boundaries and SOW clauses of Module A (or the Master Manufacturing Governance Handbook)."*\
 > 「本 PoC 驗證通過並不構成甲方必須與乙方簽訂正式導入合約之法律或商業義務；若甲方決定進入正式導入階段，乙方須依據本手冊模組 A（或製造業主手冊）之完整技術邊界與 SOW 條款重新報價與議約。」
 
-### Industry & Scenario Applicability Matrix (Module B-2) <br>產業與情境適用建議表
+## Industry & Scenario Applicability Matrix (Module B-2) <br>產業與情境適用建議表
 
 | Industry <br>Scenario<br>*產業與應用情境* | Applicability<br>*適用程度* | Legal & IP Calibration Notes<br>*法務與智慧財產權調校建議* |
 | :--- | :--- | :--- |

@@ -69,7 +69,7 @@
 > *"Vendor shall deliver a white-box rule/threshold/prompt configuration UI, data dictionary, and O&M manuals enabling Buyer's staff—without modifying core source code—to independently update business rules and trigger model updates. **Release of the final holdback (`20%–30%`) shall be contingent upon Buyer's personnel independently completing one configuration change test using the delivered manuals without Vendor assistance.** Upon contract termination for any reason, Vendor shall export all Buyer business data, logs, and tuned parameters in open standard formats (CSV/JSON/Parquet) within 15 business days at zero cost."*\
 > 「乙方須交付完整之白盒業務規則／門檻值／Prompt 設定介面、資料字典（Data Dictionary）及維護手冊，確保甲方人員無需修改核心原始碼即可獨立調整業務規則與觸發模型更新。**尾款（最後 20%–30%）之請款前提，包含由甲方人員在無乙方協助下，依手冊獨立完成一次規則變更實測。** 此外，無論因何種原因終止合約，乙方須於 15 個營業日內以通用標準格式（如 CSV/JSON/Parquet）無償完整匯出甲方所有業務資料、日誌及微調參數。」
 
-### Industry & Scenario Applicability Matrix (Module A-2) <br>產業與情境適用建議表
+## Industry & Scenario Applicability Matrix (Module A-2) <br>產業與情境適用建議表
 
 | Industry <br>Scenario<br>*產業與應用情境* | Applicability<br>*適用程度* | Negotiation & Legal Calibration Notes<br>*談判與法務條文調校建議* |
 | :--- | :--- | :--- |

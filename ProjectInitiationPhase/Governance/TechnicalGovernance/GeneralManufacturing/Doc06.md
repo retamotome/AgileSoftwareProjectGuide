@@ -57,7 +57,7 @@
   > *"That's easily solved by including **Configuration Versioning and One-Click Rollback** in the system. If our team misconfigures a setting, we roll back to your UAT-certified baseline snapshot and warranty remains intact—protecting both parties."*\
   > 「我們在系統裡加上**參數版控（Configuration Versioning）與一鍵還原（Rollback）機制**就好。我們自己改壞了，一鍵還原回你們驗收時的基準版本，保固照算；這剛好也列進你們系統的必備防呆功能裡，對雙方都有保障。」
 
-### Doc 06 Applicability & Calibration by Manufacturing Maturity <br>Doc 06 不同製造業成熟度的適用度與微調對照
+## Doc 06 Applicability & Calibration by Manufacturing Maturity <br>Doc 06 不同製造業成熟度的適用度與微調對照
 
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Most Frequent Vendor Pushbacks <br>最常遇到的業務反制 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
@@ -66,7 +66,7 @@
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Pushbacks #4, #5, #6 ("Controller parameters are proprietary", "Warranty voided if client modifies thresholds").<br>*最常遇到「控制器參數屬專有技術」、「客戶自行調整門檻值不予保固」。* | Pair Pushback #6 with **Role-Based Access Control (RBAC)** separating Process Engineer vs. Operator permissions.<br>*將第 6 題結合「製程工程師與作業員分級權限（RBAC）」來化解保固爭議。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **80% Selective Use**<br>*80% 選擇性適用* | Pushbacks #2, #4, #6 ("Cleanroom/fab UAT windows are tight", "Black-box AI IP", "Multi-chamber drift liability").<br>*最常遇到「無塵室驗證窗口緊湊」、「黑盒演算法 IP」、「多腔體漂移責任歸屬」。* | Reframe Pushback #3 around **Remote-Access Air-Gap Rules** (vendors cannot VPN into fab tools during the 30-day run).<br>*將第 3 題聚焦在「資安斷網隔離（驗收期間禁止遠端 VPN 連入機台）」。* |
 
-### Doc 06 Technical Abbreviations & Glossary <br>Doc 06 技術用語縮寫說明對照表
+## Doc 06 Technical Abbreviations & Glossary <br>Doc 06 技術用語縮寫說明對照表
 
 | Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
 | :--- | :--- | :--- | :--- |

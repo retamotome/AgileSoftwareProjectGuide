@@ -9,7 +9,7 @@
 
 ---
 
-## Description <br>說明  
+### Description <br>說明  
 
 **Project Name / 專案名稱:** `[Enter Project Name, e.g., Line XX AI Quality Inspection / Digital Twin Integration]`\
 **Review Gate / 評估關卡:** Pre-Contract / Kick-off Gate 0 Risk Screening / *簽約前／專案啟動風險快篩*\
@@ -38,7 +38,7 @@ The proposed solution is technically viable; however, to prevent *"PoC demo succ
 * **☐ Option B (Phased Shadow Pilot) / 選項 B（分階段影子試驗）：** Run a 30-day unattended shadow-mode pilot decoupled from live production before releasing full deployment budget. <br>*先以不影響既有產線的離線影子模式進行 30 天無駐點驗證，達標後再釋出正式導入預算。*
 * **☐ Option C (Hold / Re-Bid) / 選項 C（暫緩執行）：** Vendor declines autonomous O&M decoupling and baseline UAT; re-negotiate or evaluate alternative vendors. <br>*廠商無法承諾自主維護解耦與客觀驗收基準，建議重新議價或評估替代方案。*
 
-### Doc 02 Applicability & Calibration by Manufacturing Maturity <br>Doc 02 不同製造業成熟度的適用度與微調對照
+## Doc 02 Applicability & Calibration by Manufacturing Maturity <br>Doc 02 不同製造業成熟度的適用度與微調對照
 
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Executive Framing Focus <br>高層溝通切入重點 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
@@ -47,7 +47,7 @@ The proposed solution is technically viable; however, to prevent *"PoC demo succ
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Emphasize **"Multi-Brand Controller Compatibility"** and **"Internal Rollout Scalability"**.<br>*強調「跨品牌控制器相容性」與「內部團隊自行複製擴展到其他機台的能力」。* | Highlight **CapEx replication cost** (avoiding per-machine vendor license/integration fees).<br>*在長期維護風險欄強調「避免每增加一台機台就被收一次二次開發費」。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **75% Selective Use**<br>*75% 選擇性適用* | Emphasize **"Wafer/Lot Scrap Liability"** and **"CIM Architecture Compliance"**.<br>*強調「整批報廢（Scrap）賠償風險」與「符合內部 CIM 架構規範」。* | Replace "Hidden Integration Costs" with **"Security & Fab Protocol Compliance Risk"**.<br>*將「隱形成本風險」替換為「資安隔離與廠務協定合規風險」。* |
 
-### Doc 02 Technical Abbreviations & Glossary <br>Doc 02 技術用語縮寫說明對照表
+## Doc 02 Technical Abbreviations & Glossary <br>Doc 02 技術用語縮寫說明對照表
 
 | Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
 | :--- | :--- | :--- | :--- |

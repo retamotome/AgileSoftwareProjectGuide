@@ -9,7 +9,7 @@
 
 ---
 
-## Description <br>說明  
+### Description <br>說明  
 
 **Project Name / 專案名稱:** `[Enter Project Name / 填入專案名稱]`\
 **Vendor Legal Name / 投標廠商名稱:** `[To be completed by Vendor / 由廠商填寫]`\
@@ -47,7 +47,7 @@ The undersigned hereby certifies that all selections and statements above are ac
 * **Title & Contact Phone / 職稱與聯絡電話:** `______________________`
 * **Date / 簽署日期:** `2026 - [MM] - [DD]`
 
-### Doc 03 Applicability & Calibration by Manufacturing Maturity <br>Doc 03 不同製造業成熟度的適用度與微調對照
+## Doc 03 Applicability & Calibration by Manufacturing Maturity <br>Doc 03 不同製造業成熟度的適用度與微調對照
 
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Highest-Leverage Checkboxes <br>最關鍵的必答勾選項目 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ The undersigned hereby certifies that all selections and statements above are ac
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Items 1, 3, 6 (CNC/robot controller protocol adapters, hardware safety interlock bypass, adding new machine nodes).<br>*重點鎖定控制器協定轉譯、硬體安全串聯繞道機制與新增機台節點實測。* | Add **Edge Hardware BOM & Spare-Part Warranty** to Section 2 Pre-Contract Exhibits.<br>*在第二部分必附文件中增列「邊緣運算硬體清單（BOM）與備品保固表」。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **70% Selective Use**<br>*70% 選擇性適用* | Items 3, 4, 5 (Zero-scrap fail-safe bypass, 30-day unattended fab run, CR rate cap).<br>*重點鎖定零報廢繞道機制、30 天無駐點運轉與 CR 費率上限。* | Replace Item 1 (Data Cleansing) with **SECS/GEM / EAP Interface Spec & Data-Retention Compliance**.<br>*將第 1 項替換為「SECS/GEM／EAP 介面規範與資安留存合規要求」。* |
 
-### Doc 03 Technical Abbreviations & Glossary <br>Doc 03 技術用語縮寫說明對照表
+## Doc 03 Technical Abbreviations & Glossary <br>Doc 03 技術用語縮寫說明對照表
 
 | Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
 | :--- | :--- | :--- | :--- |

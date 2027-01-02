@@ -39,7 +39,7 @@
 > *"Vendor shall deliver a complete white-box configuration interface, database schema documentation, and O&M manuals enabling Buyer's engineers—without modifying core algorithm source code—to independently add equivalent machine nodes, import new SKU/recipe parameters, adjust alert thresholds, and trigger model retraining. **Release of the final holdback payment (`20%–30%` of contract value) shall be contingent upon Buyer's internal personnel independently completing one such configuration change test solely using the delivered manuals without Vendor assistance.**"*\
 > 「乙方須交付完整之白盒參數設定介面、資料庫結構說明書（Schema）及維護操作手冊，確保甲方工程師無需修改核心演算法原始碼，即可獨立完成『新增同類機台節點』、『匯入新料號／參數參數』、『調整警報門檻值』及『執行模型重新訓練』。**尾款留置金（最後 `20%–30%`）之請款前提，包含由甲方內部人員在無乙方協助下，依交付手冊獨立完成一次上述變更實測。**」
 
-### Doc 05 Applicability & Calibration by Manufacturing Maturity <br>Doc 05 不同製造業成熟度的適用度與微調對照
+## Doc 05 Applicability & Calibration by Manufacturing Maturity <br>Doc 05 不同製造業成熟度的適用度與微調對照
 
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Must-Have Clauses <br>絕不可刪減的核心條款 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
@@ -48,12 +48,12 @@
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Clauses 1, 3, 5, 6 (Controller protocol adapters, hardware safety bypass, CR cap, node expansion test).<br>*重點保留第 1、3、5、6 條。* | Add **ISO 10218 / Machine Safety E-Stop Priority** wording to Clause 3.<br>*在第 3 條補充「硬體急停（E-Stop）與安全門串聯最高優先權」文字。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **75% Selective Use**<br>*75% 選擇性適用* | Clauses 3, 4, 5, 6 (Zero-scrap bypass, 30-day fab run, CR rate cap, autonomous rule config).<br>*重點保留第 3、4、5、6 條。* | Narrow Clause 1 to **SECS/GEM API integration only** and add a **Scrap / Lot-Loss Liability Cap** clause.<br>*將第 1 條限縮為「SECS/GEM 介面串接」，並增訂「晶圓／批次報廢賠償責任條款」。* |
 
-### Doc 05 Technical Abbreviations & Glossary <br>Doc 05 技術用語縮寫說明對照表
+## Doc 05 Technical Abbreviations & Glossary <br>Doc 05 技術用語縮寫說明對照表
 
 | Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
 | :--- | :--- | :--- | :--- |
 | **SCADA** | Supervisory Control and Data Acquisition | 監控與資料擷取系統 | Industrial control software monitoring real-time PLC telemetry, alarms, and facility utilities.<br>*即時監控廠務設備、PLC 狀態與產線警報的工業監控與資料擷取系統。* |
-| **ms** | Millisecond | 毫秒（千分之一秒） | Latency unit ($1\text{ s} = 1,000\text{ ms}$) governing inline station interlock bypass thresholds.<br>*時間延遲單位*（$1\text{ 秒} = 1,000\text{ 毫秒}$）*，用於規範高速在線串聯工作站的繞道機制切換上限。* |
+| **ms** | Millisecond | 毫秒（千分之一秒） | Latency unit ($1\text{ s} = 1,000\text{ ms}$) governing inline station interlock bypass thresholds.<br>*時間延遲單位（* $1\text{ 秒} = 1,000\text{ 毫秒}$ *），用於規範高速在線串聯工作站的繞道機制切換上限。* |
 | **Audit Log** | Audit Trail / Audit Log | 稽核軌跡日誌 | Immutable system record logging who changed what parameter, when, and from what baseline value.<br>*不可竄改的系統操作紀錄，完整留存參數修改時間、操作人員與前後數值對照。* |
 | **E-Stop** | Emergency Stop | 緊急停止開關（硬體急停） | Hardware safety circuit cutting machine power/motion immediately; must override all software commands.<br>*最高優先權的硬體安全急停迴路，軟體系統絕對不得覆蓋或延遲其動作。* |
 | **ISO 10218** | ISO 10218 Robotics Safety Standard | 工業機器人安全國際標準 | International safety standard governing collaborative/industrial robot cell interlocks and fail-safes.<br>*規範工業機器人與自動化單元安全串聯及失效保護機制的國際標準。* |

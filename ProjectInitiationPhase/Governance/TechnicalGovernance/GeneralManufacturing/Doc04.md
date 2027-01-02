@@ -10,7 +10,7 @@
 ---
 
 
-## Description <br>說明  
+### Description <br>說明  
 
 **Applicable Project / 適用專案:** `[Enter Project Name / 填入專案名稱]`\
 **Document Status / 文件定位:**\
@@ -65,7 +65,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
   * Automatically flush buffered edge telemetry and reconcile timestamps once upstream ERP/MES connectivity is restored. <br>*外部系統恢復連線後，自動依時間戳記完成歷史佇列補傳與資料對齊。*
 * **Acceptance Test / 驗收測試條件:** Physically unplug the edge gateway network cable for 5 minutes and reconnect; verify zero local data loss, automatic backfill, and explicit `Signal Lost / Inference Paused` status during the outage. <br>*實際拔除邊緣閘道器網路線 5 分鐘後插回，確認本地數據未遺失、恢復連線後自動補齊，且斷線期間明確顯示「訊號中斷／暫停推論」。*
 
-### Doc 04 Applicability & Calibration by Manufacturing Maturity <br>Doc 04 不同製造業成熟度的適用度與微調對照
+## Doc 04 Applicability & Calibration by Manufacturing Maturity <br>Doc 04 不同製造業成熟度的適用度與微調對照
 
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Most Critical Scenarios <br>最常觸發的關鍵例外情境 | Calibration & Adjustments <br>微調重點 |
 | :--- | :--- | :--- | :--- |
@@ -74,7 +74,7 @@ All 6 scenarios listed below constitute routine daily shop-floor operations in g
 | **Precision Machining & Robotics**<br>*精密機械／工具機／工業機器人應用* | **90% High Fit**<br>*90% 高度適用* | Scenarios 2, 3, 6 (Tooling/fixture warm-up, CNC feed-rate overrides, high-frequency spindle vibration glitches).<br>*最常觸發換刀／暖機試切、CNC 進給率手動覆寫、主軸高頻振動採樣瞬斷。* | Add **Tool-Change / Spindle Warm-up Cycle Thresholds** to `Scenario 2` and **$\ge 1\text{ kHz}$ buffer alignment** to `Scenario 6`.<br>*在第 2 項明確定義換刀暖機轉數／時間，第 6 項加入高頻採樣緩衝對齊。* |
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **75% Selective Use**<br>*75% 選擇性適用* | Scenarios 1, 4, 6 (Hot-lot prioritization, wafer/substrate lot splitting, SECS/GEM communication timeouts).<br>*最常觸發急件（Hot Lot）插單、晶圓／載板分批追溯、SECS/GEM 通訊逾時重連。* | Replace `Scenario 3` (Operator Manual Tuning) with **Chamber Preventive Maintenance (PM) & Golden-Tool Calibration Mode**.<br>*將第 3 項（人工微調）替換為「機台預防性維護（PM）與黃金機台校準模式」。* |
 
-### Doc 04 Technical Abbreviations & Glossary <br>Doc 04 技術用語縮寫說明對照表
+## Doc 04 Technical Abbreviations & Glossary <br>Doc 04 技術用語縮寫說明對照表
 
 | Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
 | :--- | :--- | :--- | :--- |

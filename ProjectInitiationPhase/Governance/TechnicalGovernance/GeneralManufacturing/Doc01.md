@@ -7,7 +7,7 @@
 > This handbook establishes an end-to-end technical governance and procurement risk-mitigation framework for AI, Digital Twin, and automation integration initiatives across **general and smart manufacturing environments**—spanning discrete assembly (EMS), precision machining, automotive components, and brownfield/greenfield mixed-generation shop floors. Drafted with **authoritative English engineering and contractual terminology as the primary language** alongside Taiwanese industrial Traditional Chinese, all checklists, RFP confirmation forms, exception state specifications, and SOW clauses are ready for immediate deployment in cross-border or Tier-1 SI engagements. Each document concludes with a tailored **Maturity Applicability & Calibration Matrix**.\
 > *本手冊為**通用製造業與智慧製造轉型環境**（涵蓋電子組裝／EMS、精密機械、汽車零組件及跨世代混合產線）建立全生命週期的技術治理與採購風險控管框架，涵蓋前期廠商技術評估、管理層對齊、RFP 招標規格鎖定、SOW 合約防雷條款及最終 UAT 穩定度驗收。全冊以**精準的英文工程與合約法務術語為主體**，輔以台灣製造業與系統整合（SI）實務繁體中文用語，可直接套用於跨國專案或一級系統整合商發包作業；每份文件末均附有專屬的「不同製造業成熟度適用度與參數微調對照表」。*
 
-## Description <br>說明  
+### Description <br>說明  
 
 Review these 8 checkpoints during the first 15 minutes of a Kick-off or technical vendor review. Any response of *"we'll address that during implementation"* or *"out of standard scope"* triggers a **High-Risk Red Flag** that must be resolved in the SOW prior to contract execution.\
 *在專案啟動會議（Kick-off）或廠商技術複審的前 15 分鐘逐條核對以下 8 項快篩指標；只要任何一項對方回答「上線階段再看」或「不在標準報價範圍」，即標記為**高風險紅燈**，必須先補入工作說明書（SOW）再行簽約。*
@@ -36,7 +36,7 @@ Review these 8 checkpoints during the first 15 minutes of a Kick-off or technica
 * **1–2 Red Flags (Concentrated in Items 1, 3, 6) / 1～2 項紅燈（集中於第 1、3、6 項）：** Data and workflow misalignment; require fixed-cap quotes for ETL/cleansing and exception handling before contract signing. <br>*屬於「資料與現場流程未對齊」，要求廠商在報價單內單獨列出資料清洗與例外狀態處理的固定工時上限，避免後續無限追加。*
 * **Any Red Flag in Items 2, 4, 5 / 第 2、4、5 項任一紅燈：** Structural high risk; hold contract signing or restrict to offline shadow-mode testing until fallback isolation, baseline UAT, and autonomous O&M are contractually secured. <br>*屬於「結構性高風險」，在未補上備援隔離機制、客觀 Baseline 驗收與自主維護實測前，建議暫緩簽約或僅限於不影響產線的離線影子測試（Shadow Mode）。*
 
-### Doc 01 Applicability & Calibration by Manufacturing Maturity <br>Doc 01 不同製造業成熟度的適用度與微調對照
+## Doc 01 Applicability & Calibration by Manufacturing Maturity <br>Doc 01 不同製造業成熟度的適用度與微調對照
 
 | Manufacturing Maturity Tier <br>製造業成熟度類型 | Applicability <br>適用度 | Core Focus Areas <br>最該保留的核心檢核 | Calibration & Adjustments <br>參數與檢核微調重點 |
 | :--- | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ Review these 8 checkpoints during the first 15 minutes of a Kick-off or technica
 | **Highly Automated / Semiconductor Fab / OSAT**<br>*晶圓代工／先進封測／高度自動化無人工廠* | **65% Selective Use**<br>*65% 選擇性適用* | Items 2, 4, 5 (Zero-scrap isolation, unattended stability, white-box rule configurability).<br>*保留零報廢隔離、無駐點穩定度與白盒規則自主配置能力。* | Skip basic ETL questions (internal CIM team owns data pipelines); replace Item 6 with **SECS/GEM concurrency & cybersecurity air-gap checks**.<br>*略過基礎資料清洗（內部 CIM 團隊自理）；第 6 題改問「SECS/GEM 高併發延遲與資安隔離規範」。* |
 
 
-### Doc 01 Technical Abbreviations & Glossary <br>Doc 01 技術用語縮寫說明對照表
+## Doc 01 Technical Abbreviations & Glossary <br>Doc 01 技術用語縮寫說明對照表
 
 | Abbreviation <br>縮寫 | Full English Term <br>英文全名 | Taiwan Industrial Traditional Chinese <br>台灣製造與系統整合專業譯名 | Context & Functional Definition <br>本文件脈絡與實務定義 |
 | :--- | :--- | :--- | :--- |
