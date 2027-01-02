@@ -1,4 +1,4 @@
-# # Technical Governance Expansion Handbook: Enterprise AI/SaaS Deployment & R&D Exploration <br>企業 AI／SaaS 導入與 R&D 探索期技術治理擴充手冊  
+# Technical Governance Expansion Handbook: Enterprise AI/SaaS Deployment & R&D Exploration <br>企業 AI／SaaS 導入與 R&D 探索期技術治理擴充手冊  
 
 ## Module A — Enterprise AI & SaaS Governance <br>模組 A — 企業級 AI 與 SaaS 治理
 
