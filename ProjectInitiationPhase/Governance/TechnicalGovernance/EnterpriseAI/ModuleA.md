@@ -52,7 +52,7 @@
 ### 3. Core Workflow Isolation & 30-Second Bypass Clause <br>核心業務隔離與 30 秒備援機制（Fail-safe）強制條款
 
 > *"The system shall employ a decoupled sidecar architecture equipped with logical bypass and circuit-breaker mechanisms. In the event of service interruption, API latency exceeding `[X]` seconds, or anomalous outputs, Buyer's core transaction/approval workflows shall seamlessly revert to legacy rule-engine or manual review modes within **thirty (30) seconds** without stalled transactions or data loss. Final acceptance shall require passing a live simulated outage and forced service termination test."*\
-> 「本系統須採用與既有核心交易／審批系統解耦之外掛架構（Sidecar），並具備邏輯繞道（Bypass）與熔斷（Circuit Breaker）機制。當本系統發生服務中斷、API 延遲超過 `[X]` 秒或輸出異常時，既有業務系統須能於 **30 秒內無縫切換回原人工審核或舊規則引擎模式**，不得造成交易失效或資料遺失。驗收時須通過模擬斷線及強制停服之破壞性測試。」
+> 「本系統須採用與既有核心交易／審批系統解耦之外掛架構（Sidecar），並具備邏輯繞道（Bypass）與熔斷（Circuit Breaker）機制。當本系統發生服務中斷、API 延遲超過 `[X]` 秒或輸出異常時，既有業務系統須能於 **30 秒內無縫切換回原人工審核或舊規則引擎模式**，不得造成交易失效或資料遺失。驗收時須通過模擬斷線及強制中斷服務之破壞性測試。」
 
 ### 4. Unattended 30-Business-Day Peak & Baseline UAT Clause <br>「無駐點連續 30 個營業日（含高峰期）」基線驗收條款
 
